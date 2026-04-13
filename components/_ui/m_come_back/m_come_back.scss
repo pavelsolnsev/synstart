@@ -1,0 +1,31 @@
+@import '@/assets/styles/tools/mixins';
+
+.m-come-back {
+  padding: rem(20) 0;
+  @media screen and (max-width: 991px) {
+    padding: rem(16) rem(23);
+  }
+  @media screen and (max-width: 767px) {
+    padding: rem(16) rem(23);
+  }
+  &__title-wrap {
+    cursor: pointer;
+  }
+  &__link-back {
+    display: inline-flex;
+    align-items: center;
+    color: var(--a-color_text--secondary);
+    font-size: rem(18);
+    font-weight: 400;
+    line-height: rem(28);
+    @media screen and (max-width: 767px) {
+      font-size: rem(14);
+      line-height: rem(20);
+    }
+    &::before {
+      display: inline;
+      font-size: rem(18);
+      font-weight: 400;
+    }
+  }
+}

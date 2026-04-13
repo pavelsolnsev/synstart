@@ -1,0 +1,125 @@
+@import '@/assets/styles/tools/mixins';
+
+.s-whom {
+  position: relative;
+  padding: rem(40) rem(15) rem(20);
+  @media screen and (min-width: 768px) {
+    padding: rem(50) rem(0) rem(20);
+  }
+  @media screen and (min-width: 1200px) {
+    margin-top: rem(30);
+    margin-bottom: rem(15);
+    padding: rem(40) rem(30) rem(30);
+    background: #fff;
+    border-radius: rem(10);
+  }
+  @media screen and (min-width: 1600px) {
+    padding: rem(60) rem(50) rem(50);
+  }
+
+  &__title {
+    margin-bottom: rem(25);
+    @media screen and (min-width: 1200px) {
+      margin-bottom: rem(40);
+    }
+  }
+  &__box {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: rem(15);
+    @media screen and (min-width: 768px) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  &__item {
+    position: relative;
+    display: flex;
+    overflow: hidden;
+    flex-direction: column;
+    box-sizing: border-box;
+    height: auto;
+    min-height: rem(185);
+    padding: rem(25) rem(15);
+    background: var(--why-color--grey);
+    border-radius: rem(12);
+    transition: 0.4s;
+    @media screen and (min-width: 1200px) {
+      min-height: rem(270);
+      padding: rem(40);
+    }
+    &-title {
+      margin-bottom: rem(15);
+      font-size: rem(22);
+      font-weight: 500;
+      line-height: rem(24);
+      @media screen and (min-width: 1200px) {
+        margin-bottom: rem(30);
+        font-size: rem(32);
+        line-height: rem(40);
+      }
+    }
+    &-text {
+      font-family: 'TT Norms', sans-serif;
+      font-size: rem(18);
+      font-weight: 400;
+      line-height: rem(24);
+      @media screen and (min-width: 1200px) {
+        max-width: rem(385);
+        font-size: rem(20);
+        line-height: rem(28);
+      }
+    }
+    &-content {
+      width: calc(100% - rem(60));
+    }
+    &-decoration {
+      position: absolute;
+      right: -5%;
+      bottom: 105%;
+      width: rem(100);
+      &-01 {
+        position: absolute;
+        transition: 0.3s;
+      }
+      &-02 {
+        position: absolute;
+        opacity: 0;
+        transition: 0.3s;
+      }
+      &-03 {
+        position: absolute;
+        opacity: 0;
+        transition: 0.3s;
+      }
+      @media screen and (min-width: 1200px) {
+        bottom: 45%;
+        width: rem(200);
+      }
+    }
+
+    &:hover {
+      color: var(--a-color_bg);
+      background-color: var(--whom-color--green);
+      .s-whom__item-decoration {
+        &-01 {
+          opacity: 0;
+        }
+        &-02,
+        &-03 {
+          opacity: 1;
+        }
+        &-03 {
+          animation: translatePic 0.4s 0.2s ease forwards;
+          @keyframes translatePic {
+            from {
+              transform: translate(0);
+            }
+            to {
+              transform: translate(rem(2), rem(-8));
+            }
+          }
+        }
+      }
+    }
+  }
+}

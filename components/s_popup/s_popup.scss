@@ -1,0 +1,19 @@
+@import '@/assets/styles/tools/mixins';
+.s-popup {
+  .a-popup-start {
+    &__container {
+      max-width: rem(520);
+      padding: rem(40);
+      background-color: var(--a-color_banner--lightcyan);
+      @media screen and (max-width: 991px) {
+        padding: rem(24);
+      }
+    }
+    &__close {
+      margin-bottom: rem(-19);
+    }
+    & .vue-tel-input {
+      margin-bottom: rem(12);
+    }
+  }
+}

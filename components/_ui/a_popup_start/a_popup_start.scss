@@ -1,0 +1,129 @@
+@import '@/assets/styles/tools/mixins';
+
+.a-popup-start {
+  position: fixed;
+  z-index: 1001;
+  top: 0;
+  right: 0;
+  left: 0;
+  bottom: 0;
+  display: flex;
+  overflow: hidden;
+  overflow-y: auto;
+  justify-content: center;
+  align-items: flex-start;
+  width: 100vw;
+  height: 100%;
+  @media screen and (max-width: 1030px) {
+    padding-right: rem(15);
+    padding-left: rem(15);
+  }
+  @media screen and (max-width: 767px) {
+    padding: rem(20) 0;
+  }
+  &__backdrop {
+    position: fixed;
+    z-index: 2;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(17, 37, 61, 0.5);
+  }
+  &__container {
+    position: relative;
+    z-index: 3;
+    max-width: rem(550);
+    margin: auto;
+    padding: rem(40);
+    background-color: var(--a-color_banner--lightcyan);
+    border-radius: var(--a-borderRadius--bg);
+
+    @media screen and (max-width: 767px) {
+      padding: rem(20) rem(16);
+    }
+  }
+  &__close {
+    position: absolute;
+    top: rem(40);
+    right: rem(40);
+    display: flex;
+    justify-content: flex-end;
+    @media screen and (max-width: 767px) {
+      top: rem(20);
+      right: rem(20);
+    }
+  }
+  &__i {
+    font-size: rem(16);
+    cursor: pointer;
+  }
+  &__iframe {
+    position: relative;
+    &::before {
+      content: '';
+      display: block;
+      padding-bottom: calc(100% / (var(--aspect-ratio)));
+    }
+    & > :first-child {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+    }
+    & > img {
+      height: auto;
+    }
+  }
+  &--abort-test {
+    .a-popup-start {
+      &__container {
+        max-width: rem(320);
+        padding: rem(24) rem(16);
+        background-color: var(--a-color_bg);
+      }
+      &__i {
+        display: none;
+      }
+    }
+  }
+  &--confirm {
+    .a-popup-start {
+      &__container {
+        padding: rem(24);
+        background-color: var(--a-color_bg);
+      }
+      &__close {
+        top: 1rem;
+        right: 1rem;
+      }
+    }
+  }
+  &[data-type='iframe'] {
+    .a-popup-start__container {
+      position: relative;
+      min-width: rem(1000);
+      padding: 0;
+      @media screen and (max-width: 1030px) {
+        width: 100%;
+        min-width: auto;
+        margin-right: rem(15);
+        margin-left: rem(15);
+      }
+      .a-popup-start__close {
+        position: absolute;
+        top: -4px;
+        right: -4px;
+        color: #fff;
+        font-size: 24px;
+        transform: translate(100%, -100%);
+        @media screen and (max-width: 1080px) {
+          top: -10px;
+          right: 0;
+          transform: translate(0, -100%);
+        }
+      }
+    }
+  }
+}

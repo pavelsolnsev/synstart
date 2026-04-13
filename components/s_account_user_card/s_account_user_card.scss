@@ -1,0 +1,250 @@
+@import '@/assets/styles/tools/mixins';
+
+.s-account-user-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: rem(20) 0;
+  padding: rem(30) rem(40);
+  background-color: var(--a-color_bg);
+  border-radius: var(--a-borderRadius--bg);
+  @media screen and (max-width: 991px) {
+    padding: rem(30);
+  }
+  @media screen and (max-width: 767px) {
+    flex-direction: column;
+    margin-bottom: rem(8);
+    padding: 0;
+    background-color: transparent;
+  }
+
+  .a-popup-start {
+    &__container {
+      @media screen and (max-width: 767px) {
+        width: 100%;
+      }
+    }
+  }
+
+  &__col-left,
+  &__col-right {
+    position: relative;
+    display: flex;
+    align-items: center;
+    @media screen and (max-width: 767px) {
+      width: 100%;
+      padding: rem(21) rem(16);
+      background-color: var(--a-color_bg);
+      border-radius: var(--a-borderRadius--bg);
+    }
+  }
+
+  &__col-left {
+    @media screen and (max-width: 767px) {
+      margin-bottom: rem(8);
+    }
+  }
+
+  &__col-right {
+    flex-direction: column;
+    justify-content: flex-start;
+    @media screen and (max-width: 767px) {
+      flex-direction: row;
+    }
+
+    & .btn-icon {
+      position: absolute;
+      left: rem(60);
+      bottom: rem(8);
+      color: var(--a-color_active);
+      font-size: rem(22);
+      @media screen and (max-width: 991px) {
+        left: rem(50);
+      }
+      @media screen and (max-width: 767px) {
+        top: calc(50% - rem(7));
+        right: rem(125);
+        left: auto;
+        font-size: rem(12);
+      }
+    }
+  }
+
+  &__img-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: rem(110);
+    height: rem(110);
+    margin-right: rem(32);
+    background-color: var(--a-color_thumbnail);
+    cursor: pointer;
+    @media screen and (max-width: 991px) {
+      width: rem(96);
+      height: rem(96);
+      margin-right: rem(16);
+    }
+    @media screen and (max-width: 767px) {
+      width: rem(60);
+      height: rem(60);
+      margin-right: rem(12);
+    }
+  }
+
+  &__user-info {
+    display: flex;
+    flex-direction: column;
+
+    & .a-button__label {
+      justify-content: flex-start;
+      padding: 0;
+      @media screen and (max-width: 767px) {
+        font-size: rem(12);
+        line-height: rem(16);
+      }
+    }
+  }
+
+  &__user-name,
+  &__user-surname {
+    font-size: rem(44);
+    font-weight: 600;
+    line-height: rem(52);
+    @media screen and (max-width: 991px) {
+      font-size: rem(28);
+      line-height: rem(32);
+    }
+    @media screen and (max-width: 767px) {
+      font-size: rem(22);
+      line-height: rem(28);
+    }
+  }
+
+  &__user-change {
+    color: var(--a-color_link);
+    font-size: rem(16);
+    line-height: rem(24);
+    cursor: pointer;
+    @media screen and (max-width: 991px) {
+      height: rem(24);
+    }
+    @media screen and (max-width: 767px) {
+      height: rem(20) !important;
+      &.a-button {
+        margin-left: 0 !important;
+      }
+    }
+  }
+
+  &__bonus {
+    margin-bottom: rem(12);
+    padding-left: rem(32);
+    color: var(--a-color_text--secondary);
+    font-size: rem(16);
+    line-height: rem(24);
+    @media screen and (max-width: 991px) {
+      padding-left: rem(28);
+      font-size: rem(14);
+      line-height: rem(20);
+    }
+    @media screen and (max-width: 767px) {
+      margin-right: rem(16);
+      margin-bottom: 0;
+    }
+  }
+
+  &__icon-bonus {
+    position: absolute;
+    top: 0;
+    left: 0;
+    @media screen and (max-width: 991px) {
+      width: rem(20);
+    }
+    @media screen and (max-width: 767px) {
+      top: calc(50% - rem(10));
+      left: rem(16);
+    }
+  }
+  & .a-button {
+    width: rem(270);
+    @media screen and (max-width: 991px) {
+      width: rem(232);
+    }
+    @media screen and (max-width: 767px) {
+      width: rem(140);
+      height: rem(32);
+      margin-left: auto;
+    }
+  }
+  &__popup {
+    &-h3 {
+      margin-bottom: rem(24);
+      color: var(--a-color_text);
+      font-size: rem(36);
+      line-height: rem(44);
+      @media screen and (max-width: 991px) {
+        padding-top: rem(24);
+      }
+      @media screen and (max-width: 767px) {
+        font-size: rem(20);
+        line-height: rem(24);
+      }
+    }
+    & .m-form {
+      display: block;
+      padding: 0;
+      background-color: transparent;
+    }
+    & .m-form__box {
+      width: auto;
+    }
+    & .m-form__inputs {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin: 0;
+      @media screen and (max-width: 991px) {
+        width: 100%;
+      }
+    }
+    & .m-form__input {
+      width: 47%;
+      margin: 0;
+      margin-bottom: rem(16);
+      @media screen and (max-width: 991px) {
+        width: 100%;
+      }
+      @media screen and (max-width: 767px) {
+        margin-bottom: rem(12);
+      }
+    }
+    & .a-input {
+      height: rem(40);
+    }
+    & .m-form__checkbox {
+      display: none;
+    }
+    & .tel-input__wrapper {
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      width: 47%;
+      @media screen and (max-width: 991px) {
+        width: 100%;
+      }
+
+      & .vue-tel-input {
+        height: rem(40);
+        background-color: var(--a-color_bg);
+        border: rem(1) solid var(--a-color_thumbnail);
+        @media screen and (max-width: 991px) {
+          margin-bottom: rem(12);
+        }
+      }
+    }
+    & .m-form__submit {
+      width: 100%;
+      margin: rem(16) 0 0 0;
+    }
+  }
+}

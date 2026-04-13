@@ -1,0 +1,58 @@
+@import '@/assets/styles/tools/mixins';
+.m-form-newpass-start {
+  .m-form--vertical {
+    display: block;
+    padding: 0;
+    // background-color: var(--a-color_banner--lightcyan);
+    .m-form {
+      &__subtitle {
+        margin: rem(10) 0;
+        font-size: rem(16);
+      }
+      &__inputs {
+        width: 100%;
+        max-width: unset;
+      }
+      &__box {
+        margin-bottom: rem(10);
+        padding-right: 0;
+        @media screen and (max-width: 991px) {
+          width: 100%;
+        }
+        @media screen and (max-width: 767px) {
+          margin-bottom: rem(20);
+        }
+        .a-font_h5 {
+          padding-right: rem(25);
+          font-size: rem(36);
+          @media screen and (max-width: 767px) {
+            font-size: rem(24);
+          }
+        }
+      }
+      &__checkbox {
+        display: none;
+      }
+      &__input {
+        margin-bottom: rem(12);
+        order: -2;
+
+        &--green label {
+          color: var(--a-color_corporate--green);
+        }
+      }
+      &__button-login,
+      &__button-reg {
+        width: 100%;
+        margin: rem(12) 0;
+        background-color: transparent;
+        order: 2;
+      }
+    }
+  }
+  .m-form--recoverySucces {
+    .m-form__submit {
+      display: none;
+    }
+  }
+}

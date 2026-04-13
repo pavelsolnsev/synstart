@@ -1,0 +1,22 @@
+@import '@/assets/styles/tools/mixins';
+
+.s-account-tests {
+  display: flex;
+  overflow: hidden;
+  // min-height: rem(800);
+  margin-bottom: rem(20);
+  background-color: var(--a-color_bg);
+  border-radius: var(--a-borderRadius--bg);
+  @media all and (max-width: 991px) {
+    width: 100%;
+    // min-height: rem(500);
+    margin: 0 0 rem(20);
+  }
+  @media all and (max-width: 767px) {
+    // min-height: rem(550);
+    margin-bottom: rem(8);
+  }
+  &__title {
+    margin-bottom: rem(20);
+  }
+}

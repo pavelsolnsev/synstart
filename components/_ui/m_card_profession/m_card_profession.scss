@@ -1,0 +1,27 @@
+@import '@/assets/styles/tools/mixins';
+
+.m-card-vebinar {
+  &__info {
+    min-height: rem(136);
+  }
+  &__bottom {
+    .a-note {
+      &__img {
+        display: block;
+        box-sizing: border-box;
+        width: 100%;
+        max-width: inherit;
+        height: 100%;
+        max-height: inherit;
+        &-wrapper {
+          width: inherit;
+          height: inherit;
+          max-height: rem(32);
+        }
+      }
+    }
+    &-icon {
+      display: none;
+    }
+  }
+}

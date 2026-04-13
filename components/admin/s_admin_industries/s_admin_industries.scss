@@ -1,0 +1,124 @@
+@import '@/assets/styles/tools/mixins';
+
+.s-admin-industries {
+  .mb-24 {
+    margin-bottom: rem(24);
+  }
+  &__row {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  &__info {
+    width: 56.84%;
+  }
+
+  div.ql {
+    &-toolbar {
+      border-radius: var(--a-borderRadius--default) var(--a-borderRadius--default) 0 0;
+      font-family: 'TT Norms', serif;
+    }
+    &-container {
+      border-radius: 0 0 var(--a-borderRadius--default) var(--a-borderRadius--default);
+    }
+    &-blank::before {
+      color: var(--a-color_active);
+      font-family: 'TT Norms', serif;
+      font-style: normal;
+    }
+    &-blank {
+      font-size: rem(14);
+      font-weight: 400;
+      line-height: rem(20);
+    }
+    &-editor {
+      font-family: 'TT Norms', serif;
+      font-size: rem(14);
+    }
+  }
+
+  &__box {
+    max-width: rem(739);
+    margin-bottom: rem(16);
+    padding: rem(40);
+    background-color: var(--a-color_bg);
+    border-radius: var(--a-borderRadius--bg);
+
+    &-container {
+      display: flex;
+      margin: 0 rem(-10);
+      flex-wrap: wrap;
+    }
+
+    &--list {
+      position: relative;
+      width: 41.61%;
+      align-self: flex-start;
+    }
+
+    &-title {
+      margin-bottom: rem(8);
+    }
+
+    &-text {
+      margin-bottom: rem(8);
+    }
+  }
+
+  &__textarea {
+    width: calc(50% - rem(20));
+    margin: 0 rem(10) rem(16);
+
+    .a-input,
+    .a-input__row {
+      height: 100%;
+    }
+  }
+
+  &__submit,
+  &__create {
+    min-width: rem(234);
+    margin: 0 auto;
+  }
+
+  &__create {
+    margin-top: rem(40);
+  }
+
+  &__group {
+    margin-bottom: rem(24);
+
+    &--half {
+      width: calc(50% - rem(20));
+      margin: 0 rem(10);
+    }
+  }
+
+  &__item {
+    display: flex;
+    align-items: center;
+    padding: rem(20) 0;
+    &-text {
+      margin-right: auto;
+      font-size: rem(18);
+      line-height: rem(28);
+    }
+    &-icon {
+      margin-left: rem(16);
+      cursor: pointer;
+    }
+    &-link {
+      display: flex;
+    }
+
+    & + .s-admin-industries__item {
+      border-top: rem(1) solid #e6e9ed;
+    }
+    &:first-child {
+      padding-top: 0;
+    }
+    &:last-child {
+      padding-bottom: 0;
+    }
+  }
+}

@@ -1,0 +1,39 @@
+@import '@/assets/styles/tools/mixins';
+
+.a-start-note {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: rem(8) rem(10);
+  background: var(--a-color--beige);
+  border-radius: rem(10);
+  font-weight: 600;
+  @media screen and (max-width: 767px) {
+    border-radius: rem(4);
+  }
+
+  @media screen and (max-width: 767px) {
+    margin-bottom: rem(20);
+    padding: rem(7) rem(10);
+    order: 1;
+  }
+
+  &__text {
+    @media screen and (max-width: 767px) {
+      font-size: rem(12);
+    }
+  }
+
+  &__img {
+    cursor: pointer;
+    @media screen and (max-width: 767px) {
+      max-width: rem(18);
+    }
+    &--close {
+      margin-left: rem(6);
+    }
+    &--lamp {
+      margin-right: rem(6);
+    }
+  }
+}

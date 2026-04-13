@@ -1,0 +1,8 @@
+<svg width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+<line x1="79.1665" y1="50.5" x2="20.8332" y2="50.5" stroke="#707C8B"/>
+<line x1="77.5" y1="41.3334" x2="22.5" y2="41.3334" stroke="#707C8B"/>
+<line x1="77.5" y1="59.6667" x2="22.5" y2="59.6667" stroke="#707C8B"/>
+<rect x="78.6665" y="21.3334" width="57.3333" height="57.3333" rx="28.6667" transform="rotate(90 78.6665 21.3334)" stroke="#707C8B"/>
+<rect x="79.6665" y="8.83337" width="11.5" height="11.5" rx="5.75" stroke="#707C8B"/>
+<rect x="8.8335" y="79.6666" width="11.5" height="11.5" rx="5.75" stroke="#707C8B"/>
+</svg>

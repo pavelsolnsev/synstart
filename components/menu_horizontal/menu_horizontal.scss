@@ -1,0 +1,19 @@
+@import '@/assets/styles/tools/mixins';
+
+.menu-horizontal {
+  width: 100%;
+  .swiper-slide {
+    width: fit-content;
+  }
+
+  &__box {
+    z-index: 0;
+  }
+
+  &__link {
+    color: var(--a-color_text);
+    font-weight: 600;
+    white-space: nowrap;
+    text-decoration: none;
+  }
+}

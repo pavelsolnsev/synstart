@@ -1,0 +1,125 @@
+@import '@/assets/styles/tools/mixins';
+
+.s-account-chart {
+  display: flex;
+  overflow: hidden;
+  flex-direction: column;
+  width: calc(50% - 20px);
+  margin: 0 rem(10);
+  padding: rem(40);
+  background-color: var(--a-color_bg);
+  border-radius: var(--a-borderRadius--bg);
+  @media all and (max-width: 1199px) {
+    padding: rem(30);
+  }
+  @media all and (max-width: 991px) {
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto rem(20);
+  }
+  @media all and (max-width: 767px) {
+    margin-bottom: rem(8);
+    padding: rem(25) rem(16);
+  }
+  @media all and (max-width: 575px) {
+    width: 100vw;
+  }
+  .swiper {
+    &-scrollbar {
+      display: none;
+      margin: rem(7) auto;
+      background-color: var(--a-color_thumbnail);
+      @media all and (max-width: 767px) {
+        bottom: rem(-5);
+        display: flex;
+        align-items: center;
+      }
+    }
+    &-scrollbar-drag {
+      position: relative;
+      height: rem(16);
+      background-color: var(--a-color_link);
+
+      &::before {
+        content: '';
+        top: 0;
+        left: 50%;
+        display: block;
+        width: calc(100% + rem(8));
+        height: calc(100% + rem(8));
+        transform: translate(rem(-4), rem(-4));
+      }
+    }
+    &-container {
+      margin: auto rem(-30);
+      pointer-events: none;
+      @media all and (max-width: 767px) {
+        overflow: visible;
+        margin: auto 0;
+        pointer-events: unset;
+      }
+    }
+  }
+  &__button {
+    width: 100%;
+    max-width: rem(210);
+    margin: rem(10) auto 0;
+    pointer-events: none;
+    @media all and (max-width: 767px) {
+      margin-top: rem(15);
+    }
+  }
+
+  &__row {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: rem(-20);
+    flex-wrap: wrap;
+  }
+  &__note {
+    position: relative;
+    right: -100%;
+    max-width: rem(255);
+    margin-bottom: rem(20);
+    transition: right 0.5s;
+    @media all and (max-width: 1199px) {
+      max-width: unset;
+    }
+
+    &.active {
+      right: 0;
+    }
+  }
+  &__title {
+    margin-right: rem(10);
+    margin-bottom: rem(20);
+    font-size: rem(36);
+    line-height: rem(44);
+    @media all and (max-width: 991px) {
+      font-size: rem(24);
+      line-height: rem(30);
+    }
+  }
+  &__graph {
+    display: flex;
+    flex-direction: column;
+    @media all and (max-width: 575px) {
+      width: rem(513);
+    }
+
+    &-box {
+      width: 100%;
+      align-self: center;
+      @media all and (max-width: 991px) {
+        max-width: rem(510);
+        margin: rem(-20) 0;
+      }
+      @media all and (max-width: 767px) {
+        margin-top: rem(-30);
+      }
+    }
+  }
+}

@@ -1,0 +1,107 @@
+@import '@/assets/styles/tools/mixins';
+
+.a-select {
+  position: relative;
+  display: inline-block;
+
+  &__input {
+    position: relative;
+    z-index: 99;
+    padding: rem(9) rem(52) rem(9) rem(12);
+    color: transparent;
+    background: transparent;
+    border: rem(1) solid var(--a-color_thumbnail);
+    border-radius: var(--a-borderRadius--default);
+    outline: none;
+    text-shadow: 0 0 0 var(--a-color_text);
+    cursor: pointer;
+    transition: border-color 0.2s cubic-bezier(0.645, 0.045, 0.355, 1);
+
+    &:hover,
+    &:focus {
+      border: rem(1) solid var(--a-color_link);
+    }
+  }
+
+  &__img {
+    position: absolute;
+    z-index: 9;
+    top: 0;
+    right: rem(16);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    cursor: pointer;
+    transition: transform 0.3s ease-in-out;
+  }
+
+  &__img.open {
+    transform: rotate(180deg);
+  }
+
+  &__list {
+    position: absolute;
+    z-index: 100;
+    top: rem(46);
+    left: -1px;
+    overflow-y: scroll;
+    width: 100%;
+    max-height: rem(174);
+    padding: rem(6) 0;
+    background: var(--a-color_bg);
+    border: rem(1) solid var(--a-color_thumbnail);
+    border-radius: var(--a-borderRadius--default);
+    cursor: pointer;
+  }
+
+  &__option {
+    padding: rem(6) rem(12);
+    color: var(--a-color_text);
+
+    &:hover {
+      color: var(--a-color_link);
+    }
+  }
+
+  &-enter-active,
+  &-leave-active {
+    transition: all 0.3s;
+  }
+  &-enter-from,
+  &-leave-to {
+    max-height: 0 !important;
+    opacity: 0;
+  }
+
+  &__mobile-select {
+    display: flex;
+    justify-content: center;
+  }
+
+  &__mobile-select-input {
+    border: none;
+    outline: none;
+    text-align: center;
+    cursor: pointer;
+  }
+
+  &-lang {
+    &__option {
+      width: rem(80);
+      padding: rem(6) rem(12);
+      color: var(--a-color_text);
+    }
+
+    &__label {
+      margin-left: rem(8);
+      color: var(--a-color_text--secondary);
+
+      &-hoverable {
+        &:hover {
+          color: var(--a-color_link);
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,86 @@
+@import '@/assets/styles/tools/mixins';
+
+.s-profession-duties {
+  margin-bottom: rem(20);
+  padding: rem(40);
+  background: var(--a-color_bg);
+  border-radius: rem(10);
+
+  @media screen and (max-width: 768px) {
+    margin-bottom: rem(8);
+    padding: rem(30);
+  }
+
+  &__title {
+    margin-bottom: rem(20);
+    color: var(--a-color_text);
+    font-size: rem(36);
+    line-height: rem(44);
+
+    @media screen and (max-width: 768px) {
+      font-size: rem(24);
+      line-height: rem(30);
+    }
+
+    @media screen and (max-width: 640px) {
+      font-size: rem(20);
+      line-height: rem(24);
+    }
+  }
+
+  &__cards {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+  }
+
+  &__card {
+    display: flex;
+    align-items: center;
+    box-sizing: border-box;
+    width: 32%;
+    padding: rem(24);
+    border: rem(1) solid var(--a-color_thumbnail);
+    border-radius: rem(10);
+
+    @media screen and (max-width: 1042px) {
+      .a-factoid-image {
+        flex-direction: column;
+
+        &__wrap {
+          margin-right: auto;
+        }
+      }
+    }
+
+    @media screen and (max-width: 829px) {
+      width: 100%;
+
+      .a-factoid-image {
+        flex-direction: row;
+
+        &__wrap {
+          margin-right: rem(12);
+        }
+      }
+
+      &:not(:first-child) {
+        margin-top: rem(20);
+      }
+    }
+
+    @media screen and (max-width: 640px) {
+      padding: rem(16);
+    }
+
+    .a-factoid-number__title {
+      font-size: rem(20);
+      line-height: rem(30);
+
+      @media screen and (max-width: 640px) {
+        font-size: rem(18);
+        line-height: rem(28);
+      }
+    }
+  }
+}

@@ -1,0 +1,39 @@
+@import '@/assets/styles/tools/mixins';
+
+.a-date {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 0 rem(16);
+  color: var(--a-color_text);
+  border: rem(1) solid var(--a-color_thumbnail);
+  border-radius: var(--a-borderRadius--default);
+  outline: none;
+  font-size: rem(14);
+  cursor: pointer;
+
+  &:focus {
+    border: rem(1) solid var(--a-color_text--secondary);
+  }
+
+  &:invalid {
+    color: var(--a-color_link);
+    border: rem(1) solid var(--a-color_link);
+  }
+
+  &:disabled {
+    color: var(--a-color_text--secondary);
+    background-color: var(--a-color_bg--secondary);
+    border: rem(1) solid var(--a-color_bg--secondary);
+    cursor: auto;
+  }
+
+  /* &__label {
+    input:focus + & {
+      display: none;
+    }
+  } */
+}
+
+input[type='date']::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+}

@@ -1,0 +1,80 @@
+@import '@/assets/styles/tools/mixins';
+.m-form-forgotpass-start {
+  .m-form--vertical {
+    display: block;
+    padding: 0;
+    background-color: var(--a-color_bg);
+    .m-form {
+      &__inputs {
+        width: 100%;
+        max-width: unset;
+      }
+      &__box {
+        padding-right: 0;
+        @media screen and (max-width: 991px) {
+          width: 100%;
+          margin-bottom: rem(24);
+        }
+        @media screen and (max-width: 767px) {
+          margin-bottom: rem(20);
+        }
+        .a-font_h5 {
+          padding-right: rem(25);
+          font-size: rem(36);
+          font-weight: 500;
+          @media screen and (max-width: 767px) {
+            font-size: rem(24);
+          }
+        }
+      }
+      &__checkbox {
+        display: none;
+      }
+      &__input {
+        margin-bottom: rem(12);
+        order: -2;
+
+        &--green label {
+          color: var(--a-color_corporate--green);
+        }
+      }
+      &__button-reg {
+        width: 100%;
+        background-color: transparent;
+        order: 2;
+      }
+      &__succes-button-reg {
+        background-color: transparent;
+      }
+      &__succes-button-login,
+      &__succes-button-reg {
+        width: 100%;
+        margin-bottom: rem(16);
+        color: var(--a-color--orange);
+        border: 0.0625rem solid var(--a-color--orange);
+        .a-button__label {
+          font-size: rem(14);
+          font-weight: 500;
+        }
+      }
+      &__submit {
+        order: -1;
+        margin-bottom: rem(16);
+        .a-font_button {
+          font-size: rem(14);
+          font-weight: 500;
+        }
+        &.a-button--accent {
+          &:not([disabled]) {
+            background-color: var(--a-color--orange);
+          }
+        }
+      }
+    }
+  }
+  .m-form--recoverySucces {
+    .m-form__submit {
+      display: none;
+    }
+  }
+}

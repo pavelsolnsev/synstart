@@ -1,0 +1,79 @@
+@import '@/assets/styles/tools/mixins';
+.s-platform {
+  margin-bottom: rem(20);
+  background-color: var(--a-color_bg);
+  border-radius: var(--a-borderRadius--bg);
+
+  &__title {
+    margin-bottom: rem(40);
+
+    @media (max-width: 991px) {
+      margin-bottom: rem(24);
+      font-size: rem(28);
+      line-height: rem(32);
+    }
+    @media screen and (max-width: 767px) {
+      margin-bottom: rem(24);
+    }
+  }
+  &__box {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin: 0 rem(-10);
+    @media screen and (max-width: 1199px) {
+      margin: 0 rem(-6);
+    }
+  }
+  & .a-trigger {
+    width: calc(33.333% - rem(20));
+    margin: 0 rem(10);
+    cursor: unset;
+    @media screen and (max-width: 1199px) {
+      width: calc(33.333% - rem(12));
+      margin: 0 rem(6);
+    }
+    @media screen and (max-width: 575px) {
+      width: 100%;
+    }
+
+    & + .a-trigger {
+      @media screen and (max-width: 575px) {
+        margin-top: rem(24);
+      }
+    }
+
+    &__title {
+      padding-right: rem(80);
+      font-size: rem(28);
+      line-height: rem(36);
+      -webkit-line-clamp: 4;
+      @media screen and (max-width: 1199px) {
+        font-size: rem(20);
+        line-height: rem(24);
+      }
+    }
+
+    &__img {
+      vertical-align: bottom;
+      &-wrapper {
+        right: 0;
+        left: unset;
+        @media screen and (max-width: 1199px) {
+          display: flex;
+          max-width: rem(80);
+        }
+      }
+    }
+
+    &::after {
+      padding-top: 50%;
+      @media screen and (max-width: 991px) {
+        padding-top: 70%;
+      }
+      @media screen and (max-width: 767px) {
+        padding-top: rem(120);
+      }
+    }
+  }
+}

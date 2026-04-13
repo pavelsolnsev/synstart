@@ -1,0 +1,95 @@
+@import '@/assets/styles/tools/mixins';
+
+.s-account-tests-list {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: rem(40);
+  background-image: url('@/assets/images/quiz-logical-thinking/main-bg.svg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  border-radius: var(--a-borderRadius--bg);
+  @media all and (max-width: 1199px) {
+    padding: rem(30);
+  }
+  @media all and (max-width: 767px) {
+    padding: rem(24) rem(16);
+    background-image: url('@/assets/images/quiz-logical-thinking/main-bg-mobile.svg');
+    background-position-y: 9%;
+  }
+  &__box {
+    position: relative;
+    z-index: 1;
+  }
+  &__cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: rem(20);
+    @media all and (max-width: 1199px) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    @media all and (max-width: 575px) {
+      grid-template-columns: 1fr;
+    }
+  }
+  &__title {
+    margin-bottom: rem(20);
+    padding-right: rem(10);
+    font-size: rem(36);
+    line-height: rem(44);
+    @media all and (max-width: 991px) {
+      font-size: rem(28);
+      line-height: rem(32);
+    }
+
+    &:only-child {
+      margin-bottom: rem(40);
+    }
+  }
+  &__subtitle {
+    margin-bottom: rem(31);
+    font-size: rem(20);
+    font-weight: 500;
+    line-height: rem(30);
+    @media all and (max-width: 991px) {
+      margin-bottom: rem(60);
+      font-size: rem(18);
+      line-height: rem(24);
+    }
+  }
+  &__slider {
+    height: 100%;
+  }
+  &__slide {
+    height: auto;
+    @media all and (max-width: 575px) {
+      display: flex;
+      max-width: rem(272);
+      min-height: rem(400);
+    }
+  }
+  &__note {
+    position: relative;
+    right: -100%;
+    margin-bottom: rem(30);
+    transition: right 0.8s;
+    @media all and (max-width: 1199px) {
+      max-width: unset;
+    }
+
+    &.active {
+      right: 0;
+    }
+  }
+
+  &__row {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: rem(-20);
+    flex-wrap: wrap;
+  }
+}

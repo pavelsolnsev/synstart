@@ -1,0 +1,404 @@
+@use '~assets/styles/tools/mixins' as *;
+body,
+html {
+  overflow-x: hidden;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  min-height: 100vh;
+  color: var(--a-color_text);
+  font-family: 'TT Norms', serif;
+  font-size: 16px;
+  &.bg-gray {
+    background-color: var(--a-color_bg);
+    @media all and (min-width: 1200px) {
+      background-color: var(--a-color_bg--secondary);
+    }
+  }
+  &.bg-gray-total {
+    background-color: var(--a-color_bg--secondary);
+  }
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+:root {
+  --layout-width: 90rem; // 1380px
+  --layout-h-padding: 1.875rem; // 30px
+  --s-v-padding: 3.75rem; // 60px
+}
+
+.main__wrapper {
+  width: 100%;
+  margin: 0 auto;
+}
+
+.l-default {
+  max-width: var(--layout-width);
+  margin: 0 auto;
+  padding: 0 var(--layout-h-padding);
+
+  @media all and (max-width: 767px) {
+    --layout-h-padding: 0;
+  }
+}
+
+.s-padding {
+  --layout-h-padding: 2.5rem; // 40px
+  --s-v-padding: 2.5rem; // 40px
+
+  padding: var(--s-v-padding) var(--layout-h-padding);
+  @media all and (max-width: 991px) {
+    --layout-h-padding: 1.875rem; // 30px
+    --s-v-padding: 1.875rem; // 30px
+  }
+  @media all and (max-width: 767px) {
+    --layout-h-padding: 1rem; // 16px
+    --s-v-padding: 1rem; // 16px
+  }
+}
+.s-test-padding {
+  padding: rem(40) rem(40) rem(60);
+  @media screen and (max-width: 991px) {
+    padding: rem(30) rem(30) rem(60);
+  }
+  @media screen and (max-width: 767px) {
+    padding: rem(30) rem(16) rem(30);
+  }
+}
+
+.s-l-default {
+  --layout-h-padding: 3.75rem; // 60px
+
+  padding: 0 var(--layout-h-padding);
+  @media all and (max-width: 991px) {
+    --layout-h-padding: 1.875rem; // 30px
+  }
+  @media all and (max-width: 767px) {
+    --layout-h-padding: 1rem; // 16px
+  }
+}
+
+.s-v-padding {
+  padding-top: var(--s-v-padding);
+  padding-bottom: var(--s-v-padding);
+  @media all and (max-width: 991px) {
+    --s-v-padding: 2rem; // 32px
+  }
+}
+
+div.vue-tel-input {
+  display: flex;
+  width: 100%;
+  height: 3rem;
+  padding: 0;
+  color: var(--a-color_text);
+  background-color: var(--a-color_bg);
+  border: 0.063rem solid var(--a-color_thumbnail);
+  border-radius: var(--a-borderRadius--default);
+  outline: none;
+  font-size: 0.875rem;
+  &:focus {
+    border: 0.063rem solid var(--a-color_text--secondary);
+  }
+  &:invalid {
+    color: var(--a-color_link);
+    border: 0.063rem solid var(--a-color_link);
+  }
+  &:disabled {
+    color: var(--a-color_text--secondary);
+    background-color: var(--a-color_bg--secondary);
+    border: 0.063rem solid var(--a-color_bg--secondary);
+    cursor: auto;
+  }
+  &:focus-within {
+    border-color: var(--a-color_text--secondary);
+    box-shadow: none;
+  }
+  .a-input {
+    border: none;
+  }
+  .vti__input {
+    width: 100%;
+    border: none;
+    box-shadow: none;
+  }
+}
+
+.b-radius {
+  border-radius: 0.625rem; // 10px
+}
+
+#__nuxt,
+#__layout,
+#__layout > div:only-child {
+  display: flex;
+  flex: 1;
+  align-items: stretch;
+  width: 100%;
+}
+
+.screen-height > .l-default {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  width: 100%;
+}
+
+div.m-card-vebinar {
+  // min-height: 11.125rem;
+  min-height: 8.5rem;
+  @media all and (max-width: 991px) {
+    // min-height: 10.25rem;
+    min-height: 8rem;
+  }
+  &__stickers {
+    display: none;
+  }
+  &__info {
+    border-radius: var(--a-borderRadius--bg);
+  }
+  & h4.m-card-vebinar__presenter {
+    color: var(--a-color_text);
+    font-weight: 500;
+  }
+  & .a-font_m {
+    font-weight: 500;
+  }
+  & i.m-card-vebinar__bottom-icon {
+    color: var(--a-color_text);
+    font-weight: 500;
+  }
+}
+
+button.a-button-start {
+  &-xl {
+    height: rem(70);
+    @media screen and (max-width: 991px) {
+      height: rem(48);
+    }
+    .a-button__label {
+      padding: 0 rem(100);
+      font-size: rem(24);
+      font-weight: 600;
+      line-height: rem(30);
+      @media screen and (max-width: 991px) {
+        padding: 0 rem(78);
+        font-size: rem(16);
+        line-height: rem(16);
+      }
+    }
+  }
+}
+
+.noise {
+  &::before {
+    content: '';
+    position: absolute;
+    z-index: 1;
+    top: 0;
+    left: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    background-image: url('@/assets/images/quiz-logical-thinking/noise.png');
+  }
+}
+.timer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-width: rem(143);
+  margin-left: auto;
+  padding: rem(8) rem(33);
+  background: var(--a-color_corporate--yellow);
+  border-radius: rem(4);
+  text-align: center;
+  @media screen and (max-width: 767px) {
+    min-width: rem(66);
+    padding: rem(5) rem(10);
+    line-height: 0;
+  }
+
+  &__icon {
+    margin-right: rem(6);
+    @media screen and (max-width: 767px) {
+      max-width: rem(13);
+      margin-right: rem(2);
+    }
+  }
+
+  div.timer__text {
+    min-width: rem(55);
+    line-height: 1;
+    @media screen and (max-width: 767px) {
+      min-width: rem(28);
+      font-size: rem(12);
+    }
+  }
+
+  &--mobile {
+    display: none;
+    margin-left: rem(15);
+    @media screen and (max-width: 767px) {
+      display: flex;
+    }
+  }
+}
+
+/* stylelint-disable */
+.test-head {
+  display: flex;
+  align-items: center;
+  margin-bottom: rem(10);
+  @media screen and (max-width: 767px) {
+    margin-bottom: 0;
+    padding: rem(16);
+    background: linear-gradient(
+        272.76deg,
+        rgba(255, 234, 42, 0.4) -8.48%,
+        rgba(255, 189, 155, 0.31) 99.63%,
+        #ff77a3 166.78%,
+        rgba(255, 119, 163, 0.73) 166.8%
+      ),
+      #fff;
+  }
+  .timer {
+    @media screen and (max-width: 767px) {
+      display: none;
+    }
+  }
+  i.si-close {
+    display: none;
+    margin-left: auto;
+    @media screen and (max-width: 767px) {
+      display: block;
+    }
+    &::before {
+      font-size: rem(20);
+      font-weight: 600;
+    }
+  }
+}
+.test-bg-top {
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: block;
+    width: 52%;
+    max-width: rem(670);
+    height: rem(335);
+    background-image: radial-gradient(
+      93.58% 445.04% at 6.42% 12.09%,
+      rgba(255, 234, 42, 0.36) 0%,
+      rgba(255, 189, 155, 0.57) 100%
+    );
+    background-size: cover;
+    filter: blur(rem(100));
+    @media screen and (max-width: 767px) {
+      width: 62%;
+      filter: blur(rem(70));
+    }
+  }
+  &::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 45%;
+    display: block;
+    width: 36%;
+    max-width: rem(480);
+    height: rem(240);
+    background: radial-gradient(
+      118.89% 100% at 42.25% 0%,
+      #ff77a3 0%,
+      rgba(255, 189, 155, 0.5) 55.66%,
+      rgba(255, 234, 42, 0) 100%
+    );
+    filter: blur(rem(100));
+    @media screen and (max-width: 767px) {
+      width: 50%;
+      height: rem(340);
+      background: radial-gradient(
+        118.89% 100% at 42.25% 0%,
+        #ff77a3 0%,
+        rgba(255, 189, 155, 0.5) 55.66%,
+        rgba(255, 234, 42, 0) 100%
+      );
+      filter: blur(rem(110));
+    }
+  }
+}
+.test-bg-bottom {
+  &::before {
+    top: unset;
+    right: 0;
+    left: unset;
+    bottom: 0;
+    width: rem(850);
+    max-width: unset;
+    height: rem(850);
+    background: radial-gradient(
+      72.76% 77.84% at 100% 100%,
+      #ff77a3 0%,
+      rgba(255, 189, 155, 0.5) 50%,
+      rgba(255, 234, 42, 0) 100%
+    );
+    filter: blur(rem(20));
+    @media screen and (max-width: 991px) {
+      top: rem(-50);
+      width: rem(280);
+      height: calc(100% + rem(100));
+      background: radial-gradient(
+        130.44% 53.64% at 126.61% 52.86%,
+        #ff77a3 0%,
+        rgba(255, 189, 155, 0.5) 52.21%,
+        rgba(255, 234, 42, 0) 85.21%
+      );
+      filter: blur(rem(15));
+    }
+    @media screen and (max-width: 767px) {
+      top: unset;
+      left: unset;
+      bottom: 0;
+      width: rem(500);
+      height: rem(500);
+      background: radial-gradient(
+        72.76% 77.84% at 100% 100%,
+        #ff77a3 0%,
+        rgba(255, 189, 155, 0.5) 52.21%,
+        rgba(255, 234, 42, 0) 100%
+      );
+    }
+    @media screen and (max-width: 575px) {
+      width: rem(400);
+      height: rem(400);
+    }
+  }
+  &::after {
+    display: none;
+  }
+}
+.m-form {
+  &__checkbox a {
+    text-decoration: underline;
+  }
+}
+.s-title{
+  font-weight: 500;
+  font-size: rem(34);
+  line-height: rem(36);
+  @media screen and (min-width: 1200px) {
+    font-size: rem(48);
+    line-height: rem(52);
+  }
+}
+/* stylelint-enable */

@@ -1,0 +1,74 @@
+@import '@/assets/styles/tools/mixins';
+
+.m-filter {
+  .a-control {
+    &__box {
+      /* display: flex;
+      align-items: center; */
+    }
+
+    &__label {
+      padding: var(--a-padding--x1) 0 var(--a-padding--x1);
+    }
+  }
+
+  .a-button__label {
+    padding-left: 0;
+    color: var(--a-color_link);
+  }
+
+  &__search {
+    position: relative;
+    margin-bottom: rem(12);
+  }
+
+  &__title {
+    margin-bottom: rem(12);
+    line-height: rem(28);
+  }
+
+  &__list {
+    position: absolute;
+    z-index: 100;
+    left: 0;
+    overflow: hidden;
+    width: 100%;
+    padding: rem(8) rem(16);
+    background-color: var(--a-color_bg);
+    border: 1px solid var(--a-color_thumbnail);
+    box-shadow: 0 rem(4) rem(5) var(--a-color_thumbnail);
+    transition: 0.1s;
+
+    &::-webkit-scrollbar {
+      width: rem(4);
+      border-radius: var(--a-borderRadius--default);
+    }
+
+    &::-webkit-scrollbar-track {
+      background: var(--a-color_bg);
+    }
+
+    &::-webkit-scrollbar-thumb {
+      background: var(--a-color_bg--secondary);
+      border-radius: var(--a-borderRadius--default);
+    }
+
+    &::-webkit-scrollbar-thumb:hover {
+      background: var(--a-color_bg--secondary);
+    }
+
+    &.scrolled {
+      overflow-y: scroll;
+    }
+  }
+
+  &__item {
+    padding: rem(5) 0;
+    font-size: rem(14);
+    cursor: pointer;
+
+    &:hover {
+      background-color: var(--a-color_thumbnail);
+    }
+  }
+}

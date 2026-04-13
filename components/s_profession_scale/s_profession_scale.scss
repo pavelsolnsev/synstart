@@ -1,0 +1,108 @@
+@import '@/assets/styles/tools/mixins';
+
+.s-profession-scale {
+  display: flex;
+  flex-direction: column;
+  width: calc(50% - rem(10));
+  padding: rem(40);
+  background-color: var(--a-color_bg);
+  border-radius: var(--a-borderRadius--bg);
+
+  @media all and (max-width: 991px) {
+    width: 100%;
+    margin-bottom: rem(20);
+  }
+  @media all and (max-width: 767px) {
+    margin-bottom: rem(8);
+  }
+
+  &__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-bottom: rem(20);
+  }
+  &__title {
+    display: flex;
+    max-width: 80%;
+    font-size: rem(36);
+    line-height: rem(44);
+    @media all and (max-width: 991px) {
+      font-size: rem(24);
+      line-height: rem(30);
+    }
+    @media screen and (max-width: 767px) {
+      font-size: rem(20);
+      line-height: rem(24);
+    }
+  }
+  &__scale-list {
+    display: flex;
+    overflow: auto;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 100%;
+    height: 100%;
+  }
+  &__scale-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    width: 100%;
+    margin-bottom: rem(14);
+    @media all and (max-width: 991px) {
+      margin-bottom: rem(16);
+    }
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+  &__scale-wrapper {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    width: 85%;
+  }
+  &__scale-label {
+    margin-bottom: rem(4);
+    font-size: rem(16);
+    line-height: rem(22);
+    @media screen and (max-width: 767px) {
+      font-size: rem(14);
+      line-height: rem(16);
+    }
+  }
+  &__scale-bar {
+    padding-bottom: rem(6);
+
+    & .a-progress {
+      overflow: hidden;
+      background-color: var(--a-color_bg--secondary);
+      border-radius: var(--a-borderRadius--bg);
+    }
+    & .a-progressbar {
+      height: rem(10);
+      background: linear-gradient(270deg, #e4e4e4 0%, #d9d9d9 100%);
+    }
+  }
+  &__scale-item.colored {
+    .a-progressbar {
+      background: linear-gradient(270deg, #c2eaff 0%, #7bdcfe 100%);
+    }
+  }
+  &__scale-num {
+    flex: none;
+    max-width: rem(65);
+    padding-right: rem(10);
+    font-size: rem(24);
+    line-height: rem(30);
+    @media screen and (max-width: 767px) {
+      font-size: rem(18);
+    }
+
+    & span {
+      margin-left: rem(-3);
+    }
+  }
+}

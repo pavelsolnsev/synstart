@@ -1,0 +1,73 @@
+@import '@/assets/styles/tools/mixins';
+
+.s-admin-export {
+  background: var(--a-color_bg);
+  border-radius: var(--a-borderRadius--bg);
+  &__row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: rem(14);
+    margin: 0 rem(-6);
+    padding: rem(40) rem(40) rem(28);
+    flex-wrap: wrap;
+  }
+  &__input {
+    position: relative;
+    .a-date {
+      height: rem(44);
+      color: var(--a-color_text--secondary);
+      border: rem(1) solid var(--a-color_thumbnail);
+    }
+    .m-filter {
+      &__search {
+        margin-bottom: 0;
+      }
+    }
+  }
+  &__button {
+    height: rem(44);
+  }
+  &__period {
+    display: flex;
+    justify-content: space-between;
+    .s-admin-export__input {
+      width: 100%;
+      &.disabled {
+        opacity: 0.2;
+        cursor: default;
+        user-select: none;
+        pointer-events: none;
+      }
+    }
+  }
+  &__nav {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-left: rem(6);
+    &-checkbox {
+      position: relative;
+      width: rem(18);
+      height: rem(18);
+      border: rem(1) solid var(--a-color_thumbnail);
+      border-radius: var(--a-borderRadius--default);
+      cursor: pointer;
+      &::before {
+        content: url(data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iOCIgaGVpZ2h0PSI4IiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxwYXRoIGQ9Ik03LjkwNy45NThMMy44ODYgNy42MWEuNzc4Ljc3OCAwIDAxLS42NjQuMzkuNzguNzggMCAwMS0uNjE2LS4zMTRMLjEzMiA0LjQ5NWEuNjQ3LjY0NyAwIDAxLjA2LS44NTMuNjE3LjYxNyAwIDAxLjgzMy0uMDA5TDMuMTI2IDUuNTggNi44ODcuMjU1YS42Mi42MiAwIDAxLjg0LS4xNTMuNjQuNjQgMCAwMS4xOC44NTZ6IiBmaWxsPSIjZmZmIi8+PC9zdmc+);
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: 0.5rem;
+        height: 0.5rem;
+        transition: 0.2s;
+        transform: translate(-50%, -135%) scale(0);
+      }
+      &.active {
+        background: var(--a-color_thumbnail);
+        &::before {
+          transform: translate(-50%, -135%) scale(1);
+        }
+      }
+    }
+  }
+}

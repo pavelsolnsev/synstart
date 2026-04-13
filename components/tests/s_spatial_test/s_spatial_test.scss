@@ -1,0 +1,8 @@
+@import '@/assets/styles/tools/mixins';
+
+.s-spatial-test {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}

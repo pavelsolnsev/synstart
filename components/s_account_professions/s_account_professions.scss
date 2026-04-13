@@ -1,0 +1,128 @@
+@import '@/assets/styles/tools/mixins';
+
+.s-account-professions {
+  margin-bottom: rem(20);
+  padding: rem(30) rem(40);
+  background-color: var(--a-color_bg);
+  border-radius: var(--a-borderRadius--bg);
+  @media screen and (max-width: 991px) {
+    padding: rem(30);
+  }
+  @media screen and (max-width: 767px) {
+    flex-direction: column;
+    margin-bottom: rem(8);
+    padding: rem(24) rem(16);
+  }
+
+  .s-industry-about + & {
+    padding-top: 0;
+    border-radius: 0 0 var(--a-borderRadius--bg) var(--a-borderRadius--bg);
+  }
+
+  &__txt-wrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    width: 70%;
+    @media screen and (max-width: 767px) {
+      width: 100%;
+    }
+    & .s-account-professions__h2 {
+      display: flex;
+      width: 100%;
+      margin-bottom: rem(8);
+      color: var(--a-color_text);
+      font-size: rem(36);
+      font-weight: 600;
+      line-height: rem(44);
+      @media screen and (max-width: 991px) {
+        font-size: rem(24);
+        line-height: rem(30);
+      }
+      @media screen and (max-width: 767px) {
+        font-size: rem(22);
+        line-height: rem(28);
+      }
+
+      &:only-child {
+        margin-bottom: rem(20);
+        font-size: rem(28);
+        line-height: rem(36);
+        @media screen and (max-width: 991px) {
+          font-size: rem(24);
+          line-height: rem(30);
+        }
+        @media screen and (max-width: 767px) {
+          font-size: rem(22);
+          line-height: rem(28);
+        }
+      }
+    }
+  }
+
+  &__description {
+    display: flex;
+    width: 100%;
+    margin-bottom: rem(20);
+    color: var(--a-color_text);
+    font-size: rem(16);
+    font-weight: 400;
+    line-height: rem(24);
+    @media screen and (max-width: 991px) {
+      font-size: rem(14);
+      line-height: rem(20);
+    }
+    @media screen and (max-width: 767px) {
+      font-size: rem(14);
+      line-height: rem(20);
+    }
+  }
+  &__btn {
+    margin: auto 0 auto auto;
+    white-space: nowrap;
+    @media screen and (max-width: 767px) {
+      margin: auto auto 0 0;
+    }
+  }
+  &__row {
+    display: flex;
+    width: 100%;
+    margin-bottom: rem(32);
+    @media screen and (max-width: 991px) {
+      margin-bottom: rem(20);
+    }
+    & + .s-account-professions__btn {
+      margin: 0 auto;
+    }
+  }
+  &__cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: rem(20);
+    width: 100%;
+    @media screen and (max-width: 991px) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    @media screen and (max-width: 767px) {
+      grid-template-columns: 1fr;
+    }
+  }
+  &__wrapper {
+    text-decoration: none;
+    cursor: pointer;
+  }
+  &.flow-column {
+    flex-direction: column;
+  }
+  &.flow {
+    display: flex;
+    & .s-account-professions__h2 {
+      margin-bottom: rem(20);
+    }
+    & .s-account-professions__row {
+      @media screen and (max-width: 767px) {
+        margin-bottom: rem(0);
+      }
+    }
+  }
+}

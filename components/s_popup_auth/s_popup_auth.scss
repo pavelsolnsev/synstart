@@ -1,0 +1,13 @@
+@import '@/assets/styles/tools/mixins';
+.s-popup-auth {
+  .a-popup-start__container {
+    width: 100%;
+    background-color: var(--a-color_bg);
+  }
+}
+
+.after-registration {
+  .a-popup-start__container {
+    background-color: var(--a-color_bg);
+  }
+}

@@ -1,0 +1,89 @@
+@import '@/assets/styles/tools/mixins';
+
+.convention {
+  padding: rem(60) 0;
+  color: rgb(24, 38, 65);
+  font-family: 'Exo 2', 'exo_2.0', 'exo2_0', 'Exo2', sans-serif;
+  line-height: 1.25;
+  @media screen and (max-width: 767px) {
+    padding: rem(40) 0;
+  }
+
+  &__container {
+    max-width: rem(910);
+    margin: 0 auto;
+  }
+
+  &__title {
+    margin: 0 0 rem(30);
+    color: #458af3;
+    font-size: rem(36);
+    font-weight: 600;
+    text-transform: uppercase;
+    @media screen and (max-width: 767px) {
+      margin: 0 0 rem(20);
+      font-size: rem(24);
+    }
+  }
+  &__subtitle {
+    margin-bottom: rem(5);
+    font-size: rem(24);
+    font-weight: 600;
+    @media screen and (max-width: 767px) {
+      font-size: rem(22);
+    }
+  }
+  &__p {
+    margin-bottom: rem(15);
+    font-size: rem(16);
+    @media screen and (max-width: 767px) {
+      font-size: rem(14);
+    }
+  }
+  &__list {
+    margin: rem(16) 0;
+    padding-left: rem(40);
+    @media screen and (max-width: 767px) {
+      font-size: rem(14);
+    }
+    &-item {
+      list-style-type: disc;
+    }
+    &-heading {
+      @media screen and (max-width: 767px) {
+        font-size: rem(14);
+      }
+    }
+  }
+  &__link {
+    margin-bottom: rem(40);
+    color: inherit;
+    text-decoration: underline;
+  }
+  &__footer {
+    text-align: right;
+    &-text {
+      display: inline-block;
+      max-width: rem(415);
+      padding: rem(2) 0 rem(10);
+      color: #666;
+      font-size: rem(14);
+      vertical-align: top;
+    }
+  }
+  &__button {
+    display: inline-block;
+    width: 100%;
+    max-width: rem(215);
+    margin-left: rem(10);
+    color: #fff;
+    background: #458af3;
+    box-shadow: rem(3) rem(3) rem(3) #000;
+    transition: opacity 0.2s;
+
+    &:hover {
+      background: #458af3;
+      opacity: 0.9;
+    }
+  }
+}

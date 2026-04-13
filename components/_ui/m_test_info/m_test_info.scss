@@ -1,0 +1,70 @@
+@import '@/assets/styles/tools/mixins';
+
+.m-test-info {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  height: 100%;
+
+  .m-test-info {
+    &__title {
+      @media screen and (max-width: 767px) {
+        font-size: rem(24);
+        line-height: rem(30);
+      }
+    }
+    &__head {
+      display: flex;
+      align-items: center;
+      margin-bottom: auto;
+      cursor: pointer;
+    }
+    &__btn-back {
+      margin-right: rem(16);
+      background-color: var(--a-color_bg);
+      pointer-events: none;
+      @media screen and (max-width: 991px) {
+        width: rem(30);
+        height: rem(30);
+      }
+      i {
+        color: var(--a-color_text--secondary);
+        font-size: rem(14);
+      }
+    }
+    &__items {
+      display: flex;
+      flex-wrap: wrap;
+      margin-top: rem(25);
+      @media screen and (max-width: 480px) {
+        flex-direction: column;
+      }
+    }
+    &__item {
+      display: flex;
+      align-items: center;
+      margin: 0 rem(30) rem(30) 0;
+      &-text {
+        margin-left: rem(12);
+      }
+      &-icon {
+        @media screen and (max-width: 767px) {
+          max-width: rem(40);
+        }
+      }
+    }
+    &__subtitle {
+      margin-bottom: rem(40);
+      @media screen and (max-width: 991px) {
+        margin-bottom: rem(30);
+      }
+    }
+    &__btn-begin {
+      @media screen and (max-width: 480px) {
+        width: 100%;
+      }
+    }
+  }
+}

@@ -1,0 +1,103 @@
+@import '@/assets/styles/tools/mixins';
+// .m-form-reg-start {
+//   .m-form--vertical {
+//     display: block;
+//     padding: 0;
+//     background-color: var(--a-color_bg);
+
+//     // .a-input {
+//     //   border: none;
+//     // }
+//     .m-form {
+//       &__inputs {
+//         width: 100%;
+//         max-width: unset;
+//       }
+//       &__box {
+//         padding-right: 0;
+//         @media screen and (max-width: 991px) {
+//           width: 100%;
+//           margin-bottom: rem(24);
+//         }
+//         @media screen and (max-width: 575px) {
+//           margin-bottom: rem(20);
+//         }
+//         .a-font_h5 {
+//           font-size: rem(34);
+//           font-weight: 500;
+//           @media screen and (max-width: 575px) {
+//             font-size: rem(24);
+//           }
+//         }
+//       }
+//       &__subtitle {
+//         color: var(--a-color_text--secondary);
+//         font-size: rem(20);
+//         line-height: rem(24);
+//       }
+//       &__checkbox {
+//         order: 2;
+//         margin: rem(16) auto;
+//         .a-control__box input:checked + .a-control__switch--checkbox {
+//           background-color: var(--a-color--orange);
+//           border: 1px solid var(--a-color--orange);
+//         }
+//         .a-control__switch {
+//           border: 1px solid var(--a-color--orange);
+//         }
+//       }
+//       &__info-or {
+//         margin: 0 auto;
+//         font-size: rem(14);
+//         font-weight: 400;
+//         line-height: rem(16);
+//         text-align: center;
+//         order: 3;
+//       }
+//       &__code-error {
+//         width: 100%;
+//         margin-bottom: rem(12);
+//         color: var(--a-color_link);
+//         font-size: rem(16);
+//       }
+//       &__input {
+//         margin-bottom: rem(12);
+//       }
+//       &__button-login {
+//         width: 100%;
+//         margin-top: rem(16);
+//         color: var(--a-color--orange);
+//         background-color: transparent;
+//         border: 0.0625rem solid var(--a-color--orange);
+//         font-size: rem(14);
+//         font-weight: 500;
+//         line-height: rem(16);
+//         order: 4;
+//       }
+//       &__filter {
+//         position: relative;
+//         width: 100%;
+
+//         .a-input {
+//           height: rem(48);
+//         }
+//       }
+//       &__submit {
+//         .a-font_button {
+//           font-size: rem(14);
+//           font-weight: 500;
+//         }
+//         &.a-button--accent {
+//           &:not([disabled]) {
+//             background-color: var(--a-color--orange);
+//           }
+//         }
+//       }
+//     }
+
+//     .vue-tel-input {
+//       margin-bottom: rem(12);
+//       // border: none;
+//     }
+//   }
+// }

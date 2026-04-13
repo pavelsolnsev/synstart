@@ -1,0 +1,83 @@
+@import '@/assets/styles/tools/mixins';
+/* stylelint-disable no-descending-specificity */
+.m-card-direction {
+  display: flex;
+  flex-direction: column;
+  padding: 1.25rem 0.9375rem;
+  border: rem(1) solid #cfd3d8;
+  border-radius: var(--a-borderRadius--bg);
+  outline: none;
+  cursor: pointer;
+  transition: 0.3s;
+  &:hover {
+    border: 0.0625rem solid var(--a-color--yellow-light);
+    box-shadow: 0 0 0 0.0625rem var(--a-color--yellow-light);
+    .m-card-direction__icon {
+      background: #ffe259;
+    }
+    .m-card-direction__btn {
+      color: #000;
+      background: #ffe259;
+      border: rem(1) solid #ffe259;
+    }
+  }
+  &__top {
+    display: flex;
+    justify-content: space-between;
+  }
+  &__info {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+  }
+  &__title {
+    margin-top: 0.8125rem;
+    font-size: 1.125rem;
+    font-weight: 500;
+    line-height: 1.3125rem;
+  }
+  &__description {
+    color: #707c8b;
+    font-size: 0.875rem;
+    font-weight: 400;
+    line-height: 1.25rem;
+    p {
+      display: none;
+      &:first-child {
+        display: block;
+        margin: rem(10) 0 rem(20);
+      }
+    }
+  }
+  &__btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    max-width: rem(115);
+    min-height: rem(38);
+    margin-top: auto;
+    color: #707c8b;
+    border: rem(1) solid #eee;
+    border-radius: rem(4);
+    font-size: rem(14);
+    line-height: 135%;
+    transition: 0.3s;
+  }
+  &__icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 3rem;
+    height: 3rem;
+    margin-left: 1.875rem;
+    background: #f5f5f5;
+    border-radius: 50%;
+    transition: 0.3s;
+    flex-shrink: 0;
+    img {
+      max-width: 1.25rem;
+    }
+  }
+}

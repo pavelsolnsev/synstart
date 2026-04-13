@@ -1,0 +1,59 @@
+@import '@/assets/styles/tools/mixins';
+
+.a-preview {
+  box-sizing: border-box;
+
+  &__drag {
+    display: flex;
+    height: rem(48);
+    border: rem(1) dashed var(--a-color_active);
+    cursor: pointer;
+
+    &.drag-in {
+      background: var(--a-color_bg--secondary);
+    }
+
+    &-text {
+      margin: auto;
+      color: var(--a-color--secondary);
+    }
+  }
+  &__images {
+    display: flex;
+  }
+  &__image {
+    position: relative;
+    max-width: rem(290);
+    max-height: rem(50);
+    margin: rem(15) auto 0;
+    cursor: pointer;
+
+    img {
+      max-width: rem(290);
+      max-height: rem(50);
+    }
+  }
+  &__delete {
+    position: absolute;
+    top: 0;
+    right: 0;
+    background-color: var(--a-color--white);
+  }
+  &__input {
+    display: none;
+  }
+
+  /* &--single {
+    display: flex;
+
+    .a-preview {
+      &__drag {
+        flex: 1;
+      }
+      &__image {
+        max-width: rem(60);
+        max-height: rem(48);
+      }
+    }
+  } */
+}

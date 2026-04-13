@@ -1,0 +1,52 @@
+@use '~assets/styles/tools/mixins' as *;
+
+.a-start-font {
+  &-h2 {
+    font-size: rem(44);
+    font-weight: 600;
+    line-height: rem(52);
+    @media screen and (max-width: 991px) {
+      font-size: rem(28);
+      line-height: rem(32);
+    }
+    @media screen and (max-width: 767px) {
+      font-size: rem(24);
+      line-height: rem(30);
+    }
+  }
+  &-sm {
+    font-size: rem(20);
+    font-weight: 600;
+    line-height: rem(30);
+    @media screen and (max-width: 991px) {
+      font-size: rem(18);
+      line-height: rem(24);
+    }
+  }
+  &-md {
+    font-size: rem(32);
+    font-weight: 600;
+    line-height: rem(40);
+    @media screen and (max-width: 991px) {
+      font-size: rem(28);
+      line-height: rem(32);
+    }
+    @media screen and (max-width: 767px) {
+      font-size: rem(18);
+      line-height: rem(24);
+    }
+  }
+  &-md-s {
+    font-size: rem(24);
+    font-weight: 600;
+    line-height: rem(30);
+    @media screen and (max-width: 991px) {
+      font-size: rem(18);
+      line-height: rem(24);
+    }
+    @media screen and (max-width: 767px) {
+      font-size: rem(16);
+      line-height: rem(24);
+    }
+  }
+}

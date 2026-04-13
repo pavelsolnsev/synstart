@@ -1,0 +1,238 @@
+@import '@/assets/styles/tools/_mixins';
+
+$float-type: '1.5s', '1.7s', '1.9s', '2.1s', '2.3s', '2.5s', '2.7s';
+
+@function sample($list) {
+  @return nth($list, random(length($list)));
+}
+
+.s-industries {
+  width: 100%;
+  max-width: 1460px;
+  margin: 0 auto;
+  background-color: var(--a-color_bg);
+  border-radius: var(--a-borderRadius--bg);
+  @media screen and (max-width: 575px) {
+    padding-bottom: rem(28);
+  }
+
+  .s-padding {
+    @media screen and (max-width: 1199px) {
+      padding: rem(40) rem(30) rem(25);
+    }
+    @media screen and (max-width: 767px) {
+      padding: rem(30) rem(15) rem(20);
+    }
+    &.s-industries__head {
+      @media screen and (max-width: 1199px) {
+        padding-bottom: rem(0);
+      }
+    }
+    &.s-industries__figures {
+      @media screen and (max-width: 1199px) {
+        padding-top: rem(25);
+      }
+      @media screen and (max-width: 575px) {
+        padding-top: rem(20);
+      }
+    }
+  }
+  .figure {
+    display: flex;
+    flex-direction: column;
+    padding: rem(20) rem(15);
+    border: rem(1) solid #cfd3d8;
+    border-radius: rem(10);
+    outline: none;
+    -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+    opacity: 0;
+    cursor: pointer;
+    transition: 0.3s;
+    animation-name: fadeIn;
+    animation-duration: 0.8s;
+    -webkit-animation-timing-function: ease-in-out;
+    -webkit-animation-iteration-count: 1;
+    -webkit-animation-direction: normal;
+    animation-fill-mode: forwards;
+    @media screen and (max-width: 575px) {
+      display: flex;
+      justify-content: center;
+      transition: opacity 1s;
+      animation: none;
+    }
+    &:active {
+      outline: none;
+      -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+    }
+    /* stylelint-disable no-descending-specificity */
+    &:hover {
+      border: rem(1) solid var(--a-color--yellow-light);
+      box-shadow: 0 0 0 rem(1) var(--a-color--yellow-light);
+      .figure__decoration {
+        background: #ffe259;
+      }
+      .figure__btn {
+        color: #000;
+        background: #ffe259;
+        border: rem(1) solid #ffe259;
+      }
+    }
+    &__top {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: rem(10);
+    }
+    &__title {
+      margin-top: rem(13);
+      font-size: rem(18);
+      font-weight: 500;
+      line-height: rem(21);
+    }
+    &__decoration {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: rem(48);
+      height: rem(48);
+      margin-left: rem(30);
+      background: #f5f5f5;
+      border-radius: 50%;
+      transition: 0.3s;
+      flex-shrink: 0;
+      img {
+        max-width: rem(20);
+      }
+    }
+    &__description {
+      margin-bottom: rem(20);
+      color: #707c8b;
+      font-size: rem(14);
+      font-weight: 400;
+      line-height: rem(20);
+      p:not(:first-child) {
+        display: none;
+      }
+    }
+    &__btn {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 100%;
+      max-width: rem(115);
+      min-height: rem(38);
+      margin-top: auto;
+      color: #707c8b;
+      border: rem(1) solid #eee;
+      border-radius: rem(4);
+      font-size: rem(14);
+      line-height: 135%;
+      transition: 0.3s;
+    }
+    &--1 {
+      animation-delay: #{sample($float-type)};
+    }
+    &--2 {
+      animation-delay: #{sample($float-type)};
+    }
+    &--3 {
+      animation-delay: #{sample($float-type)};
+    }
+    &--4 {
+      animation-delay: #{sample($float-type)};
+    }
+    &--5 {
+      animation-delay: #{sample($float-type)};
+    }
+    &--6 {
+      animation-delay: #{sample($float-type)};
+    }
+    &--7 {
+      animation-delay: #{sample($float-type)};
+    }
+    &--8 {
+      animation-delay: #{sample($float-type)};
+    }
+    &--9 {
+      animation-delay: #{sample($float-type)};
+    }
+    &--10 {
+      animation-delay: #{sample($float-type)};
+    }
+    &--11 {
+      animation-delay: #{sample($float-type)};
+    }
+    &--12 {
+      animation-delay: #{sample($float-type)};
+    }
+    &--13 {
+      animation-delay: #{sample($float-type)};
+    }
+    &--14 {
+      animation-delay: #{sample($float-type)};
+    }
+    &--15 {
+      animation-delay: #{sample($float-type)};
+    }
+
+    &.active {
+      opacity: 1;
+    }
+  }
+  .m-come-back {
+    margin-bottom: rem(20);
+    padding: 0;
+    @media screen and (max-width: 575px) {
+      margin-bottom: rem(10);
+    }
+  }
+  &__wrapper {
+    width: 100%;
+    max-width: rem(1460);
+    margin: rem(20) auto 0;
+  }
+  &__canvas {
+    overflow: visible;
+    vertical-align: bottom;
+    @media screen and (max-width: 575px) {
+      display: block;
+      max-width: rem(360);
+      margin: rem(-35) rem(10) 0;
+    }
+
+    a {
+      cursor: pointer;
+    }
+  }
+  &__figures {
+    display: grid;
+    padding-top: 0;
+    grid-template-columns: repeat(3, 1fr);
+    gap: rem(20);
+    @media screen and (max-width: 1199px) {
+      gap: rem(15);
+    }
+    @media screen and (max-width: 991px) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    @media screen and (max-width: 576px) {
+      grid-template-columns: 1fr;
+    }
+  }
+  &__title {
+    padding-bottom: 0;
+    font-size: rem(28);
+    line-height: rem(32);
+    @media screen and (max-width: 767px) {
+      font-size: rem(24);
+      line-height: rem(30);
+    }
+  }
+  @keyframes fadeIn {
+    0% {
+      opacity: 0;
+    }
+    100% {
+      opacity: 1;
+    }
+  }
+}

@@ -1,0 +1,102 @@
+@import '@/assets/styles/tools/mixins';
+/* stylelint-disable no-descending-specificity */
+.s-account-tests-list {
+  &__map {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: rem(20);
+    margin-bottom: rem(48);
+    @media all and (max-width: 1199px) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    @media all and (max-width: 575px) {
+      grid-template-columns: 1fr;
+    }
+  }
+  &__point {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-height: rem(125);
+    padding: rem(18);
+    background: var(--a-color_bg);
+    border-radius: var(--a-borderRadius--bg);
+    cursor: pointer;
+    @media all and (max-width: 575px) {
+      min-height: rem(112);
+    }
+    &:hover {
+      background: linear-gradient(90.9deg, #e74c86 -3.96%, #f8a25a 102.62%);
+      .s-account-tests-list__point-title {
+        background: -webkit-linear-gradient(360deg, #e74c86 0%, #f8a25a 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        transition: background-color 0.2s;
+      }
+    }
+    &::before {
+      content: '';
+      position: absolute;
+      top: 0.125rem;
+      left: 0.125rem;
+      display: block;
+      width: calc(100% - 0.25rem);
+      height: calc(100% - 0.25rem);
+      background: var(--a-color_bg);
+      border-radius: 0.5rem;
+    }
+    &._passed {
+      background: linear-gradient(90.9deg, #8ccb5e -3.96%, #8ccb5e 102.62%);
+      &:hover {
+        background: linear-gradient(90.9deg, #e74c86 -3.96%, #f8a25a 102.62%);
+        .s-account-tests-list__point-title {
+          background: -webkit-linear-gradient(360deg, #e74c86 0%, #f8a25a 100%);
+          -webkit-background-clip: text;
+          -webkit-text-fill-color: transparent;
+          transition: background-color 0.2s;
+        }
+      }
+    }
+    &._disabled {
+      opacity: 0.5;
+      cursor: default;
+      user-select: none;
+      pointer-events: none;
+      &._passed {
+        background: inherit;
+      }
+    }
+    &-title {
+      position: relative;
+      margin-bottom: rem(10);
+      font-size: 1.25rem;
+      font-weight: 600;
+      line-height: 135%;
+    }
+    &-description {
+      position: relative;
+      margin-bottom: rem(15);
+      font-size: 1rem;
+      font-weight: 400;
+      line-height: 135%;
+    }
+    &-time {
+      position: relative;
+      margin-bottom: rem(5);
+      font-size: 0.75rem;
+      line-height: 1rem;
+    }
+    &-count {
+      position: relative;
+      &::before {
+        content: url('/images/clock-icon-grey.svg');
+        display: inline-block;
+        margin-right: rem(5);
+        vertical-align: middle;
+      }
+    }
+    &-bottom {
+      margin-top: auto;
+    }
+  }
+}

@@ -1,0 +1,30 @@
+@import '@/assets/styles/tools/mixins';
+
+.s-admin-tabs {
+  margin-bottom: rem(20);
+  .a-button {
+    border-color: var(--a-color_thumbnail);
+    &.active {
+      color: var(--a-color_link);
+      font-weight: 600;
+    }
+
+    &:first-child {
+      border-radius: rem(5) 0 0 rem(5);
+    }
+
+    &:not(:first-child) {
+      border-left: none;
+      border-radius: 0;
+    }
+
+    &:last-child {
+      border-radius: 0 rem(5) rem(5) 0;
+    }
+  }
+
+  &__tabs,
+  &__row {
+    display: flex;
+  }
+}

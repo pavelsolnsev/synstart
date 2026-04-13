@@ -1,0 +1,35 @@
+@import '@/assets/styles/tools/mixins';
+
+.m-after-registration {
+  display: flex;
+  flex-direction: column;
+
+  &__title {
+    margin-bottom: rem(31);
+    font-size: rem(36);
+    line-height: rem(44);
+  }
+  &__description {
+    margin-bottom: rem(6);
+    font-size: rem(18);
+    font-weight: 700;
+    line-height: rem(24);
+
+    .email {
+      color: var(--a-color_link);
+    }
+  }
+  &__alert {
+    margin-bottom: rem(6);
+    font-size: rem(14);
+    line-height: rem(20);
+  }
+  &__image {
+    margin: 0 auto rem(20);
+  }
+  &__button {
+    width: 100%;
+    max-width: rem(223);
+    margin: 0 auto;
+  }
+}

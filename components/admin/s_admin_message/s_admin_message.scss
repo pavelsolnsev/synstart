@@ -1,0 +1,25 @@
+@import '@/assets/styles/tools/mixins';
+
+.s-admin-message {
+  .a-popup {
+    &__container {
+      padding: rem(40);
+    }
+    &__close {
+      position: absolute;
+      top: rem(15);
+      right: rem(15);
+    }
+  }
+
+  &__title {
+    margin: rem(5) 0;
+    font-size: rem(24);
+    font-weight: 500;
+  }
+
+  &__subtitle {
+    margin-top: rem(10);
+    font-size: rem(22);
+  }
+}

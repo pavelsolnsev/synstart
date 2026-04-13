@@ -1,0 +1,137 @@
+@import '@/assets/styles/tools/mixins';
+
+.s-how {
+  position: relative;
+  margin-bottom: rem(24);
+  background: var(--a-color_bg);
+  border-radius: rem(16);
+  @media screen and (max-width: 767px) {
+    margin-bottom: rem(16);
+  }
+  .a-listElement {
+    &__wrapper {
+      align-items: flex-start;
+      margin-bottom: rem(20);
+
+      @media screen and (max-width: 1199px) {
+        margin-bottom: rem(13);
+      }
+    }
+
+    &__number {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-width: rem(26);
+      min-height: rem(26);
+      max-height: rem(26);
+      margin-right: rem(10);
+      color: var(--a-color_text);
+      background: var(--a-color_corporate--yellow);
+      border-radius: rem(6);
+      font-weight: 600;
+
+      @media screen and (max-width: 1199px) {
+        min-width: rem(20);
+        min-height: rem(20);
+        max-height: rem(20);
+        margin-right: rem(8);
+      }
+    }
+
+    &__label {
+      @media screen and (max-width: 1199px) {
+        font-size: rem(16);
+        line-height: rem(22);
+      }
+    }
+
+    &:last-child {
+      .a-listElement {
+        &__wrapper {
+          margin-bottom: 0;
+        }
+      }
+    }
+  }
+
+  .a-button {
+    height: rem(48);
+    @media screen and (max-width: 767px) {
+      width: 100%;
+    }
+  }
+
+  &__info {
+    width: 55%;
+    margin-left: auto;
+
+    @media screen and (max-width: 767px) {
+      width: 100%;
+      margin-left: 0;
+    }
+  }
+
+  &__title {
+    margin-bottom: rem(32);
+
+    @media screen and (max-width: 1199px) {
+      margin-bottom: rem(16);
+      font-size: rem(26);
+      line-height: rem(30);
+    }
+  }
+
+  &__list {
+    max-width: rem(551);
+    margin-bottom: rem(32);
+
+    @media screen and (max-width: 767px) {
+      margin-bottom: rem(24);
+    }
+  }
+
+  &__wrapper {
+    position: relative;
+    overflow: hidden;
+    padding: rem(32) 0 rem(40);
+
+    @media screen and (max-width: 1199px) {
+      padding: rem(20) 0;
+    }
+
+    @media screen and (max-width: 767px) {
+      padding: rem(20) var(--a-padding--x4);
+    }
+  }
+
+  &__img {
+    position: absolute;
+    display: flex;
+    align-items: flex-end;
+    @media screen and (max-width: 767px) {
+      display: none;
+    }
+    &--back {
+      z-index: 1;
+      top: 0;
+      left: 0;
+
+      @media screen and (max-width: 1199px) {
+        left: -30%;
+        width: rem(570);
+      }
+    }
+
+    &--main {
+      z-index: 2;
+      left: 0;
+      bottom: 0;
+
+      @media screen and (max-width: 1199px) {
+        left: -5%;
+        width: rem(363);
+      }
+    }
+  }
+}

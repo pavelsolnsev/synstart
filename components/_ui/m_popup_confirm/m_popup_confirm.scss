@@ -1,0 +1,23 @@
+@import '@/assets/styles/tools/mixins';
+.m-popup-confirm {
+  .a-button {
+    &--cansel {
+      margin-left: rem(8);
+    }
+  }
+  &__row {
+    display: flex;
+    justify-content: flex-start;
+  }
+  &__title {
+    margin-bottom: rem(36);
+    font-size: rem(24);
+    font-weight: 600;
+    line-height: rem(30);
+  }
+  &__description {
+    margin-bottom: rem(60);
+    font-size: rem(14);
+    line-height: rem(20);
+  }
+}

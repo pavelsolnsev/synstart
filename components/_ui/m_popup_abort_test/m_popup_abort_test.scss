@@ -1,0 +1,23 @@
+@import '@/assets/styles/tools/mixins';
+.m-popup-abort-test {
+  .a-button {
+    flex: 1;
+    &--cansel {
+      margin-left: rem(8);
+    }
+  }
+  &__row {
+    display: flex;
+  }
+  &__title {
+    margin-bottom: rem(8);
+    font-size: rem(24);
+    font-weight: 600;
+    line-height: rem(30);
+  }
+  &__description {
+    margin-bottom: rem(60);
+    font-size: rem(14);
+    line-height: rem(20);
+  }
+}

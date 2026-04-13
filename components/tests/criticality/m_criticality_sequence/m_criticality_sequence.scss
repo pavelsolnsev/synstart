@@ -1,0 +1,192 @@
+@import '@/assets/styles/tools/mixins';
+
+.m-criticality-sequence {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: rem(40) rem(40) rem(60);
+  @media screen and (max-width: 991px) {
+    padding: rem(30) rem(30) rem(60);
+  }
+  @media screen and (max-width: 767px) {
+    padding: 0;
+    border-radius: var(--a-borderRadius--bg);
+  }
+  &__title {
+    padding-right: rem(15);
+  }
+  &__content {
+    display: flex;
+    flex: 1;
+    @media screen and (max-width: 767px) {
+      padding: rem(16);
+    }
+  }
+  &__wrapper {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    justify-content: flex-end;
+    align-items: flex-start;
+
+    @media screen and (max-width: 575px) {
+      align-items: center;
+    }
+  }
+  &__row {
+    display: flex;
+    align-items: flex-start;
+    @media screen and (max-width: 575px) {
+      width: 100%;
+    }
+
+    &--question {
+      @media screen and (max-width: 767px) {
+        justify-content: space-between;
+        width: 100%;
+        margin: 0 0 auto;
+        order: -1;
+      }
+    }
+
+    & + .m-criticality-sequence__row {
+      margin-top: rem(40);
+      @media screen and (max-width: 991px) {
+        margin-top: rem(30);
+      }
+      @media screen and (max-width: 767px) {
+        margin-top: 0;
+      }
+    }
+  }
+  &__text {
+    max-width: rem(800);
+    padding-bottom: rem(20);
+  }
+  &__display {
+    min-width: rem(420);
+    padding: rem(24);
+    color: var(--a-color_text--secondary);
+    background-color: var(--a-color_bg--secondary);
+    border-radius: var(--a-borderRadius--default);
+    font-weight: 600;
+    text-align: center;
+    letter-spacing: -0.2rem;
+    @media screen and (max-width: 991px) {
+      min-width: rem(364);
+      margin-bottom: rem(20);
+      padding: rem(21) rem(24);
+    }
+    @media screen and (max-width: 575px) {
+      width: 100%;
+      min-width: unset;
+      max-width: rem(360);
+      margin: 0 auto rem(20);
+    }
+  }
+  &__answers {
+    display: flex;
+    width: 100%;
+    margin-bottom: rem(24);
+    flex-wrap: wrap;
+
+    /* Chrome, Safari, Edge, Opera */
+    input::-webkit-outer-spin-button,
+    input::-webkit-inner-spin-button {
+      margin: 0;
+      -webkit-appearance: none;
+    }
+
+    /* Firefox */
+    input[type='number'] {
+      -moz-appearance: textfield;
+    }
+  }
+  &__answer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-width: rem(72);
+    height: rem(72);
+    margin-right: rem(16);
+    margin-bottom: rem(16);
+    padding: rem(16);
+    color: var(--a-color_active);
+    background-color: var(--a-color_bg--secondary);
+    border-radius: var(--a-borderRadius--default);
+    text-align: center;
+    @media screen and (max-width: 767px) {
+      min-width: rem(55);
+      height: rem(55);
+    }
+  }
+  &__input {
+    max-width: rem(420);
+    margin-bottom: rem(16);
+    @media screen and (max-width: 991px) {
+      max-width: rem(360);
+    }
+    @media screen and (max-width: 575px) {
+      width: 100%;
+      margin: 0 auto rem(16);
+    }
+    .a-input {
+      height: rem(100);
+      padding: 0 rem(10);
+      background: transparent;
+      font-size: rem(44);
+      font-weight: 600;
+      line-height: rem(52);
+      text-align: center;
+      @media screen and (max-width: 991px) {
+        height: rem(72);
+        font-size: rem(32);
+        line-height: rem(40);
+      }
+      @media screen and (max-width: 575px) {
+        min-width: unset;
+        height: rem(55);
+        font-size: rem(24);
+        line-height: rem(30);
+      }
+
+      &__row {
+        display: block;
+        margin: 0;
+      }
+    }
+  }
+  &__bottom {
+    display: flex;
+    align-items: center;
+    @media screen and (max-width: 575px) {
+      flex-direction: column;
+      width: 100%;
+      max-width: rem(360);
+      margin: 0 auto 0;
+      .a-button {
+        width: 100%;
+      }
+    }
+  }
+  &__btn-next {
+    display: inline-flex;
+    color: var(--a-color_bg);
+    @media screen and (max-width: 767px) {
+      display: flex;
+      margin: auto;
+    }
+  }
+  &__tick {
+    margin-left: rem(16);
+    color: var(--a-color_active);
+    vertical-align: middle;
+    @media screen and (max-width: 575px) {
+      display: block;
+      margin: rem(15) 0 0;
+      text-align: center;
+    }
+  }
+}

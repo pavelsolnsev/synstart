@@ -1,0 +1,52 @@
+@import '@/assets/styles/tools/mixins';
+
+.m-card-industry {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--a-padding--x6); // в дизайне 28px
+  border: rem(1) solid var(--a-color_thumbnail);
+  border-radius: rem(10);
+
+  @media screen and (max-width: 767px) {
+    flex-direction: column-reverse;
+    justify-content: start;
+    align-items: flex-start;
+    min-height: rem(180);
+    padding: var(--a-padding--x3);
+  }
+
+  &:hover {
+    color: var(--a-color_link);
+  }
+
+  &__title {
+    font-size: rem(18);
+    line-height: rem(21);
+    @media screen and (max-width: 767px) {
+      font-size: rem(14);
+    }
+  }
+
+  &__icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-width: rem(60);
+    height: rem(60);
+    background: var(--a-color_bg--secondary);
+    border: rem(1) solid var(--a-color_bg--secondary);
+    border-radius: 100%;
+
+    @media screen and (max-width: 767px) {
+      min-width: rem(45);
+      height: rem(45);
+      margin-bottom: rem(12);
+    }
+
+    .m-card-industry:hover & {
+      background-color: transparent;
+      border: rem(1) solid var(--a-color_bg--secondary);
+    }
+  }
+}

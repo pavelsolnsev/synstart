@@ -1,0 +1,44 @@
+@import '@/assets/styles/tools/mixins';
+.a-popup-start {
+  .m-popup-professions {
+    .a-button {
+      &--cansel {
+        margin-left: rem(8);
+      }
+    }
+    &__row {
+      display: flex;
+      justify-content: flex-start;
+    }
+    &__title {
+      margin-bottom: rem(6);
+      font-size: rem(36);
+      font-weight: 600;
+      line-height: rem(44);
+      @media screen and (max-width: 767px) {
+        font-size: rem(22);
+        line-height: rem(28);
+      }
+    }
+    &__description {
+      font-size: rem(18);
+      line-height: rem(24);
+    }
+    &__link {
+      display: block;
+      margin-top: rem(16);
+
+      & + .m-popup-professions__link {
+        margin-top: rem(15);
+      }
+    }
+  }
+  &--user-professions & {
+    &__container {
+      position: relative;
+      width: 32.5rem;
+      padding: 2.5rem;
+      background-color: var(--a-color_bg);
+    }
+  }
+}

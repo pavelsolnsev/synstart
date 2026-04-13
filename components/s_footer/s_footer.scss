@@ -1,0 +1,23 @@
+@import '@/assets/styles/tools/mixins';
+.s-footer {
+  &-start {
+    width: 100%;
+    max-width: 1920px;
+    margin: auto auto 0;
+    background: #272727;
+  }
+  .s-footer__accord {
+    &:first-child {
+      cursor: unset;
+    }
+  }
+  &__socials-link {
+    color: var(--a-color_bg);
+  }
+  &__application-block {
+    max-width: rem(410);
+  }
+  &__top-logo {
+    padding-right: 10px;
+  }
+}

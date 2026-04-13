@@ -1,0 +1,85 @@
+@import '@/assets/styles/tools/mixins';
+
+.s-admin-table {
+  .swiper {
+    &-container {
+      padding-bottom: rem(20);
+      @media screen and (max-width: 1360px) {
+        width: calc(100vw - rem(60));
+      }
+    }
+    &-slide {
+      width: fit-content;
+    }
+    &-scrollbar {
+      bottom: rem(10);
+      height: rem(4);
+      background-color: var(--a-color_bg--secondary);
+    }
+    &-scrollbar-drag {
+      height: rem(4);
+      background: var(--a-color_thumbnail);
+
+      /* position: relative;
+      height: rem(16);
+      background-color: var(--a-color_link); */
+
+      /* &::before {
+        content: "";
+        top: 0;
+        left: 50%;
+        display: block;
+        width: calc(100% + rem(8));
+        height: calc(100% + rem(8));
+        transform: translate(rem(-4), rem(-4));
+      } */
+    }
+  }
+  &__head {
+    display: grid;
+    align-items: center;
+    background-color: var(--a-color_banner--lightcyan);
+    font-size: rem(16);
+    line-height: rem(22);
+    grid-template-columns: /* rem(140) rem(194) */
+      rem(160) rem(230) rem(210) rem(240) rem(150) rem(160) rem(200) rem(210)
+      rem(266);
+    & > div {
+      padding: rem(12) rem(24);
+    }
+  }
+  &__row {
+    display: grid;
+    font-size: rem(16);
+    line-height: rem(22);
+    grid-template-columns: /* rem(140) rem(194) */
+      rem(160) rem(230) rem(210) rem(240) rem(150) rem(160) rem(200) rem(210)
+      rem(266);
+    & > div {
+      padding: rem(12) rem(24);
+    }
+    & + .s-admin-table__row {
+      border-top: rem(1) solid var(--a-color_thumbnail);
+    }
+  }
+  &__nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: rem(20) auto 0;
+    padding-bottom: rem(20);
+    &-link {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: rem(80);
+      min-height: rem(32);
+      margin: 0 rem(8);
+      background: var(--a-color_banner--lightcyan);
+      border: none;
+      border-radius: var(--a-borderRadius--default);
+      outline: none;
+      cursor: pointer;
+    }
+  }
+}

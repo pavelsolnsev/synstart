@@ -1,0 +1,260 @@
+@import '@/assets/styles/tools/mixins';
+
+.s-header {
+  position: fixed;
+  z-index: 3;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: rem(20) 0;
+  background-color: var(--a-color_bg);
+  @media screen and (max-width: 767px) {
+    padding: rem(12) 0;
+  }
+  .mr-20 {
+    margin-right: rem(20);
+  }
+  &__box {
+    display: flex;
+  }
+  &__links {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    @media screen and (max-width: 767px) {
+      position: absolute;
+      top: 100%;
+      right: 0;
+      left: 0;
+      flex-direction: column;
+      align-items: unset;
+      padding: rem(12) 0;
+      background-color: var(--a-color_bg--secondary);
+      transform: translate(-100%);
+      &.active {
+        z-index: 1;
+        transform: translate(0);
+      }
+    }
+
+    .a-button {
+      white-space: nowrap;
+      cursor: pointer;
+      @media screen and (max-width: 767px) {
+        width: 100%;
+        max-width: rem(360);
+        margin: 0 auto rem(15);
+      }
+
+      &--accent {
+        border: rem(1) solid var(--a-color_link);
+      }
+    }
+  }
+  &__btn {
+    &-login {
+      width: 100%;
+      max-width: rem(200);
+      margin-left: auto;
+      color: var(--a-color_link);
+      border: 0.0625rem solid var(--a-color_link);
+      .a-font_button {
+        font-weight: 500;
+      }
+    }
+  }
+  &__link {
+    margin-right: rem(24);
+    font-weight: 500;
+    white-space: nowrap;
+    @media screen and (max-width: 767px) {
+      margin: 0 0 rem(15);
+      padding: rem(8) rem(16);
+      background-color: var(--a-color_bg);
+      border-radius: var(--a-borderRadius--bg);
+    }
+  }
+  &__lk {
+    display: block;
+    .s-header__link + & {
+      margin-left: auto;
+      @media screen and (max-width: 767px) {
+        margin-left: unset;
+      }
+    }
+    .a-button {
+      pointer-events: none;
+    }
+
+    & + .a-button {
+      @media screen and (max-width: 767px) {
+        width: 100%;
+        margin-left: auto;
+      }
+    }
+  }
+  &__user {
+    z-index: 2;
+    margin-left: auto;
+    pointer-events: none;
+
+    @media screen and (max-width: 767px) {
+      margin: rem(10) auto rem(20);
+    }
+
+    &-wrap {
+      position: relative;
+      display: flex;
+      margin-left: auto;
+      cursor: pointer;
+      @media screen and (max-width: 767px) {
+        flex-direction: column;
+        margin-left: unset;
+      }
+
+      .s-header__user-admin + & {
+        margin-left: 0;
+      }
+
+      img {
+        background-color: var(--a-color_thumbnail);
+      }
+    }
+    &-admin {
+      display: flex;
+      align-items: center;
+      margin-left: auto;
+
+      .a-button {
+        pointer-events: none;
+      }
+    }
+  }
+  &__burger {
+    position: relative;
+    z-index: 2;
+    margin-left: auto;
+    &.a-button--accent {
+      color: var(--a-color_text--secondary);
+      background-color: transparent;
+    }
+    .a-button__icon {
+      font-size: rem(24);
+    }
+  }
+  &__btn-fixed {
+    position: fixed;
+    z-index: 10;
+    left: rem(16);
+    bottom: rem(8);
+    width: calc(100% - 32px);
+    min-height: rem(48);
+    color: var(--a-color_text);
+    background-color: var(--a-color--yellow);
+    font-family: 'TT Norms', sans-serif;
+    .a-button__label {
+      font-size: rem(18);
+      font-weight: 500;
+      line-height: rem(20);
+    }
+    &:active,
+    &:hover {
+      background: var(--a-color--yellow-hover);
+    }
+  }
+  &__tooltip {
+    @media screen and (min-width: 768px) {
+      position: absolute;
+      z-index: 2;
+      top: 50%;
+      right: 50%;
+      display: grid;
+      overflow: hidden;
+      width: rem(217);
+      max-height: 0;
+      background-color: var(--a-color_bg--secondary);
+      border-radius: rem(4);
+      opacity: 0;
+      box-shadow: 0 0 rem(14) rgba(207, 211, 216, 0.35);
+      transition: max-height 0.1s, opacity 0.1s;
+      grid-template-columns: 1fr;
+      grid-gap: rem(2);
+    }
+    @media screen and (max-width: 767px) {
+      display: block;
+    }
+
+    .s-header {
+      &__btn-home,
+      &__btn-logout {
+        width: 100%;
+        border: none;
+        border-radius: 0;
+        @media screen and (max-width: 767px) {
+          border: rem(1) solid var(--a-color_active);
+          border-radius: var(--a-borderRadius--default);
+        }
+
+        span {
+          justify-content: flex-start;
+          font-size: rem(14);
+          font-weight: 400;
+          @media screen and (max-width: 767px) {
+            justify-content: center;
+            font-size: rem(16);
+            font-weight: 500;
+          }
+        }
+      }
+    }
+
+    &.active {
+      @media screen and (min-width: 768px) {
+        max-height: rem(300);
+        opacity: 1;
+      }
+    }
+  }
+  &__logo {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    margin-right: rem(44);
+    @media screen and (max-width: 1199px) {
+      max-width: rem(244);
+      margin-right: rem(32);
+    }
+    @media screen and (max-width: 767px) {
+      max-width: rem(131);
+      margin-right: 0;
+    }
+  }
+  &::before {
+    @media screen and (max-width: 767px) {
+      content: '';
+      position: absolute;
+      z-index: 2;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: inherit;
+    }
+  }
+  & .l-default {
+    @media screen and (max-width: 767px) {
+      padding: 0 rem(16);
+    }
+  }
+  & .shadow {
+    @media screen and (max-width: 767px) {
+      position: fixed;
+      z-index: 1;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.6);
+    }
+  }
+}

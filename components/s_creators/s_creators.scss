@@ -1,0 +1,269 @@
+@import '@/assets/styles/tools/mixins';
+.s-creators {
+  position: relative;
+  padding: rem(40) rem(15);
+  color: var(--a-color_bg);
+  background: var(--a-color--orange);
+  @media screen and (min-width: 768px) {
+    display: flex;
+    justify-content: space-between;
+    width: calc(100% + rem(60));
+    margin-left: rem(-30);
+    padding: rem(50) rem(30) rem(40);
+  }
+  @media screen and (min-width: 1200px) {
+    width: 100%;
+    margin-top: rem(30);
+    margin-bottom: rem(15);
+    margin-left: 0;
+    padding: rem(40) rem(30);
+    border-radius: rem(10);
+  }
+  @media screen and (min-width: 1600px) {
+    padding: rem(30) rem(50);
+  }
+  &:hover {
+    .s-creators__image-decoration {
+      &-circle {
+        bottom: rem(12);
+        @media screen and (min-width: 465px) {
+          bottom: rem(20);
+        }
+        @media screen and (min-width: 768px) {
+          bottom: rem(12);
+        }
+        @media screen and (min-width: 991px) {
+          bottom: rem(20);
+        }
+      }
+      &-oval {
+        @media screen and (min-width: 320px) {
+          &._01 {
+            bottom: rem(260);
+          }
+          &._02 {
+            bottom: rem(270);
+          }
+          &._03 {
+            bottom: rem(280);
+          }
+          &._04 {
+            bottom: rem(290);
+          }
+          &._05 {
+            bottom: rem(300);
+          }
+        }
+        @media screen and (min-width: 465px) {
+          &._01 {
+            bottom: rem(335);
+          }
+          &._02 {
+            bottom: rem(350);
+          }
+          &._03 {
+            bottom: rem(365);
+          }
+          &._04 {
+            bottom: rem(380);
+          }
+          &._05 {
+            bottom: rem(395);
+          }
+        }
+        @media screen and (min-width: 768px) {
+          &._01 {
+            bottom: rem(260);
+          }
+          &._02 {
+            bottom: rem(270);
+          }
+          &._03 {
+            bottom: rem(280);
+          }
+          &._04 {
+            bottom: rem(290);
+          }
+          &._05 {
+            bottom: rem(300);
+          }
+        }
+        @media screen and (min-width: 991px) {
+          &._01 {
+            bottom: rem(335);
+          }
+          &._02 {
+            bottom: rem(350);
+          }
+          &._03 {
+            bottom: rem(365);
+          }
+          &._04 {
+            bottom: rem(380);
+          }
+          &._05 {
+            bottom: rem(395);
+          }
+        }
+      }
+    }
+  }
+  &__title {
+    margin-bottom: rem(25);
+    @media screen and (min-width: 768px) {
+      br {
+        display: none;
+      }
+    }
+    @media screen and (min-width: 1200px) {
+      margin-top: rem(40);
+    }
+  }
+  &__description {
+    margin-bottom: rem(25);
+    font-family: 'TT Norms', sans-serif;
+    font-size: rem(21);
+    font-weight: 500;
+    line-height: rem(24);
+    @media screen and (min-width: 1200px) {
+      max-width: rem(700);
+      font-size: rem(27);
+      line-height: rem(32);
+    }
+  }
+  &__box {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: rem(10);
+    @media screen and (min-width: 1200px) {
+      max-width: rem(770);
+      grid-template-columns: repeat(3, 1fr);
+      gap: rem(20);
+    }
+  }
+  &__item {
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    min-height: rem(65);
+    padding: rem(15);
+    background: var(--a-color_bg);
+    border-radius: var(--a-borderRadius--default);
+    @media screen and (min-width: 1200px) {
+      min-height: rem(80);
+    }
+    &:hover {
+      .s-creators__item-image {
+        &-01 {
+          opacity: 0;
+        }
+        &-02 {
+          opacity: 1;
+        }
+      }
+    }
+    /* stylelint-disable no-descending-specificity */
+    &-image {
+      max-width: rem(125);
+      @media screen and (min-width: 465px) {
+        max-width: unset;
+      }
+      @media screen and (min-width: 768px) {
+        max-width: rem(125);
+      }
+      @media screen and (min-width: 991px) {
+        max-width: unset;
+      }
+      &-01 {
+        position: absolute;
+        opacity: 1;
+        transition: 0.3s;
+      }
+      &-02 {
+        position: absolute;
+        opacity: 0;
+        transition: 0.3s;
+      }
+    }
+  }
+  &__content {
+    @media screen and (min-width: 768px) {
+      width: 44%;
+    }
+    @media screen and (min-width: 1200px) {
+      width: calc(100% - rem(480));
+    }
+  }
+  &__image {
+    margin-top: rem(30);
+    @media screen and (min-width: 768px) {
+      width: 54%;
+      margin: auto;
+    }
+    @media screen and (min-width: 1200px) {
+      width: rem(420);
+    }
+    &-box {
+      position: relative;
+      max-width: rem(330);
+      margin: 0 auto;
+      @media screen and (min-width: 465px) {
+        max-width: rem(420);
+      }
+      @media screen and (min-width: 768px) {
+        max-width: rem(330);
+      }
+      @media screen and (min-width: 991px) {
+        max-width: rem(420);
+      }
+      @media screen and (min-width: 1200px) {
+        margin: 0 0 0 auto;
+      }
+    }
+    &-decoration {
+      position: absolute;
+      &-circle {
+        left: rem(11);
+        bottom: rem(100);
+        width: rem(60);
+        transition: 0.5s;
+        @media screen and (min-width: 465px) {
+          left: rem(17);
+          bottom: rem(125);
+          width: unset;
+        }
+        @media screen and (min-width: 768px) {
+          left: rem(11);
+          bottom: rem(100);
+          width: rem(60);
+        }
+        @media screen and (min-width: 991px) {
+          left: rem(17);
+          bottom: rem(125);
+          width: unset;
+        }
+      }
+      &-oval {
+        right: rem(0);
+        bottom: rem(250);
+        width: rem(80);
+        transition: 0.5s;
+        @media screen and (min-width: 465px) {
+          bottom: rem(320);
+          width: unset;
+        }
+        @media screen and (min-width: 768px) {
+          bottom: rem(250);
+          width: rem(80);
+        }
+        @media screen and (min-width: 991px) {
+          bottom: rem(320);
+          width: unset;
+        }
+      }
+    }
+  }
+}
